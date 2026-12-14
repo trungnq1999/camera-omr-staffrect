@@ -16,6 +16,7 @@ Backgrounds outside the page are blurred in photographs that showed other docume
 | `benchmark/pages.csv` | page list (piece, composer, source, licence) |
 | `benchmark/true_geometry/<phone>.csv` | per photograph: true orientation and paper corners (feature matching against the print) |
 | `code/rectify_v22` | **StaffRect** (frozen configuration used in the paper) |
+| `code/rectify_v2` | shared modules imported by StaffRect (staff detection, clef templates, up/down cues); not a separate method |
 | `code/boundary_rectify` | **Boundary** page-boundary baseline (frozen) |
 | `code/baselines` | UVDoc, DocTr and DocGeoNet wrappers, orientation classifiers (Tesseract, docTR), geometric evaluation |
 | `code/pipeline`, `code/smt_eval` | engine runner and SER scoring (music21 tokens) |
