@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đánh dấu góc giấy</title>
+<style>
+  :root { --bg:#16181c; --panel:#202329; --fg:#e8e8e8; --mut:#9aa0a6; --acc:#ffb300; --ok:#4caf50; }
+  html,body { margin:0; height:100%; background:var(--bg); color:var(--fg); font:14px system-ui,sans-serif; }
+  #bar { display:flex; gap:12px; align-items:center; padding:8px 12px; background:var(--panel); flex-wrap:wrap; }
+  #bar b { color:var(--acc); }
+  button,label.btn { background:#33373f; color:var(--fg); border:1px solid #444; border-radius:6px; padding:5px 10px; cursor:pointer; }
+  button:hover,label.btn:hover { background:#3d424b; }
+  #wrap { position:relative; height:calc(100% - 92px); }
+  canvas { display:block; cursor:crosshair; }
+  #loupe { position:absolute; width:220px; height:220px; border:2px solid var(--acc); border-radius:4px;
+           pointer-events:none; display:none; background:#000; }
+  #help { padding:6px 12px; color:var(--mut); font-size:13px; }
+  .k { background:#33373f; border-radius:3px; padding:0 5px; color:var(--fg); }
+</style>
+</head>
+<body>
+<div id="bar">
+  <label class="btn">Chọn thư mục ảnh<input id="dir" type="file" webkitdirectory multiple hidden></label>
+  <label class="btn">…hoặc chọn các ảnh<input id="files" type="file" accept="image/*" multiple hidden></label>
+  <button id="prev">← Trước</button><button id="next">Sau →</button>
+  <span id="pos">Chưa có ảnh</span>
+  <span id="step"></span>
+  <button id="flag">Đánh dấu: khó/không chắc</button>
+  <button id="dl">Tải corners_manual.csv</button>
+  <span id="done" style="color:var(--mut)"></span>
+</div>
+<div id="help">
+  Bấm 4 góc <b>tờ giấy</b> (mép giấy, không phải mép khuông nhạc) theo thứ tự so với <b>bản nhạc</b>:
+  1 trên-trái (theo chiều đọc nhạc: khoá nhạc nằm bên trái, khuông đầu tiên ở trên) → 2 trên-phải → 3 dưới-phải → 4 dưới-trái. Góc bị khuất/ra ngoài ảnh: bấm ở vị trí ước lượng (vùng xám quanh ảnh).
+  Kéo điểm để chỉnh. <span class="k">Z</span> xoá điểm cuối · <span class="k">Enter</span>/<span class="k">→</span> ảnh sau ·
+  <span class="k">←</span> ảnh trước · <span class="k">F</span> đánh dấu khó. Tiến độ được lưu tự động trong trình duyệt.
+</div>
+<div id="wrap"><canvas id="cv"></canvas><canvas id="loupe" width="220" height="220"></canvas></div>
+<script>
+const LABEL = ["1 trên-trái", "2 trên-phải", "3 dưới-phải", "4 dưới-trái"];
+const COL = ["#ff5252", "#ffb300", "#40c4ff", "#69f0ae"];
+const KEY = "annot_corners_v1";
+let files = [], idx = 0, img = null, data = {};
+try { data = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { data = {}; }
+const cv = document.getElementById("cv"), ctx = cv.getContext("2d");
+const lp = document.getElementById("loupe"), lctx = lp.getContext("2d");
+let view = { s: 1, ox: 0, oy: 0 }, drag = -1, mouse = null;
+
+function save() { try { localStorage.setItem(KEY, JSON.stringify(data)); } catch (e) {} }
+function cur() { const f = files[idx]; if (!f) return null;
+  return data[f.name] || (data[f.name] = { pts: [], flag: 0, W: 0, H: 0 }); }
+
+function setFiles(list) {
+  files = [...list].filter(f => /\.(jpe?g|png)$/i.test(f.name)).sort((a, b) => a.name.localeCompare(b.name));
+  idx = files.findIndex(f => !(data[f.name] && data[f.name].pts.length === 4)); if (idx < 0) idx = 0;
+  load();
+}
+document.getElementById("dir").onchange = e => setFiles(e.target.files);
+document.getElementById("files").onchange = e => setFiles(e.target.files);
+
+function load() {
+  if (!files.length) return;
+  const f = files[idx], im = new Image();
+  im.onload = () => { img = im; const c = cur(); c.W = im.naturalWidth; c.H = im.naturalHeight; save(); fit(); draw(); };
+  im.src = URL.createObjectURL(f);
+}
+function fit() {
+  const wrap = document.getElementById("wrap");
+  cv.width = wrap.clientWidth; cv.height = wrap.clientHeight;
+  if (!img) return;
+  const pad = 0.08, W = img.naturalWidth * (1 + 2 * pad), H = img.naturalHeight * (1 + 2 * pad);
+  view.s = Math.min(cv.width / W, cv.height / H);
+  view.ox = (cv.width - img.naturalWidth * view.s) / 2; view.oy = (cv.height - img.naturalHeight * view.s) / 2;
+}
+window.onresize = () => { fit(); draw(); };
+const toImg = (x, y) => [(x - view.ox) / view.s, (y - view.oy) / view.s];
+const toScr = (p) => [p[0] * view.s + view.ox, p[1] * view.s + view.oy];
+
+function draw() {
+  ctx.fillStyle = "#2a2d33"; ctx.fillRect(0, 0, cv.width, cv.height);
+  const c = cur();
+  if (!img || !c) return;
+  ctx.drawImage(img, view.ox, view.oy, img.naturalWidth * view.s, img.naturalHeight * view.s);
+  if (c.pts.length > 1) {
+    ctx.strokeStyle = "#ffb300"; ctx.lineWidth = 2; ctx.beginPath();
+    c.pts.forEach((p, i) => { const q = toScr(p); i ? ctx.lineTo(...q) : ctx.moveTo(...q); });
+    if (c.pts.length === 4) ctx.closePath(); ctx.stroke();
+  }
+  c.pts.forEach((p, i) => { const q = toScr(p);
+    ctx.fillStyle = COL[i]; ctx.beginPath(); ctx.arc(q[0], q[1], 6, 0, 7); ctx.fill();
+    ctx.font = "bold 15px system-ui"; ctx.fillStyle = "#000"; ctx.fillText(String(i + 1), q[0] + 9, q[1] - 7);
+    ctx.fillStyle = COL[i]; ctx.fillText(String(i + 1), q[0] + 8, q[1] - 8); });
+  const n = Object.values(data).filter(d => d.pts.length === 4).length;
+  document.getElementById("pos").innerHTML = `Ảnh <b>${idx + 1}/${files.length}</b>: ${files[idx].name}`;
+  document.getElementById("step").innerHTML = c.pts.length < 4 ? `Bấm góc <b style="color:${COL[c.pts.length]}">${LABEL[c.pts.length]}</b>` : `<span style="color:var(--ok)">Đủ 4 góc ✓</span>`;
+  document.getElementById("flag").textContent = c.flag ? "Đã đánh dấu khó (bấm để bỏ)" : "Đánh dấu: khó/không chắc";
+  document.getElementById("done").textContent = `Đã xong ${n} ảnh`;
+}
+function drawLoupe(x, y) {
+  if (!img) return;
+  const [ix, iy] = toImg(x, y);
+  const sw = 220 / 3;                     // kính lúp: phóng 3x so với pixel ảnh gốc
+  lctx.fillStyle = "#2a2d33"; lctx.fillRect(0, 0, 220, 220);
+  lctx.imageSmoothingEnabled = false;
+  lctx.drawImage(img, ix - sw / 2, iy - sw / 2, sw, sw, 0, 0, 220, 220);
+  lctx.strokeStyle = "#ffb300"; lctx.beginPath(); lctx.moveTo(110, 0); lctx.lineTo(110, 220); lctx.moveTo(0, 110); lctx.lineTo(220, 110); lctx.stroke();
+  lp.style.display = "block";
+  lp.style.left = (x > cv.width - 260 ? x - 240 : x + 20) + "px";
+  lp.style.top = (y > cv.height - 260 ? y - 240 : y + 20) + "px";
+}
+function near(x, y) { const c = cur(); if (!c) return -1;
+  for (let i = 0; i < c.pts.length; i++) { const q = toScr(c.pts[i]); if (Math.hypot(q[0] - x, q[1] - y) < 10) return i; } return -1; }
+cv.onmousedown = e => { const c = cur(); if (!c) return;
+  const i = near(e.offsetX, e.offsetY); if (i >= 0) { drag = i; return; }
+  if (c.pts.length < 4) { c.pts.push(toImg(e.offsetX, e.offsetY).map(v => Math.round(v * 10) / 10)); save(); draw(); } };
+cv.onmousemove = e => { mouse = [e.offsetX, e.offsetY];
+  if (drag >= 0) { cur().pts[drag] = toImg(e.offsetX, e.offsetY).map(v => Math.round(v * 10) / 10); draw(); }
+  drawLoupe(e.offsetX, e.offsetY); };
+cv.onmouseup = () => { if (drag >= 0) { drag = -1; save(); } };
+cv.onmouseleave = () => { lp.style.display = "none"; drag = -1; };
+cv.oncontextmenu = e => { e.preventDefault(); undo(); };
+function undo() { const c = cur(); if (c && c.pts.length) { c.pts.pop(); save(); draw(); } }
+function go(d) { if (!files.length) return; idx = Math.max(0, Math.min(files.length - 1, idx + d)); load(); }
+document.getElementById("prev").onclick = () => go(-1);
+document.getElementById("next").onclick = () => go(1);
+document.getElementById("flag").onclick = () => { const c = cur(); if (c) { c.flag = c.flag ? 0 : 1; save(); draw(); } };
+document.onkeydown = e => {
+  if (e.key === "z" || e.key === "Z") undo();
+  else if (e.key === "Enter" || e.key === "ArrowRight") go(1);
+  else if (e.key === "ArrowLeft") go(-1);
+  else if (e.key === "f" || e.key === "F") document.getElementById("flag").click();
+};
+document.getElementById("dl").onclick = () => {
+  const rows = ["file,W,H,x1,y1,x2,y2,x3,y3,x4,y4,hard"];
+  Object.keys(data).sort().forEach(k => { const d = data[k]; if (d.pts.length !== 4) return;
+    rows.push([k, d.W, d.H, ...d.pts.flat(), d.flag].join(",")); });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([rows.join("\n") + "\n"], { type: "text/csv" }));
+  a.download = "corners_manual.csv"; a.click();
+};
+fit(); draw();
+</script>
+</body>
+</html>

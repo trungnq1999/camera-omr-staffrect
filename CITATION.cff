@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or benchmark, please cite the paper."
-title: "Staff-guided rectification of phone photographs for optical music recognition"
+title: "StaffRect: Page geometry and orientation from staff lines for camera-based optical music recognition"
 authors:
   - family-names: Nguyen
     given-names: Quang Trung

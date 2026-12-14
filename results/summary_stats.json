@@ -1,0 +1,3457 @@
+{
+ "main_and_baselines": {
+  "main": {
+   "ip14pm|v2|homr": [
+    14.8,
+    11.3,
+    18.7
+   ],
+   "ip14pm|v2|audiveris": [
+    39.2,
+    34.0,
+    44.8
+   ],
+   "ip14pm|v2|smt": [
+    35.6,
+    28.0,
+    43.6
+   ],
+   "ip14pm|oracle_rect|homr": [
+    7.4,
+    4.9,
+    10.3
+   ],
+   "ip14pm|oracle_rect|audiveris": [
+    31.6,
+    26.4,
+    37.1
+   ],
+   "ip14pm|oracle_rect|smt": [
+    29.7,
+    21.9,
+    38.2
+   ],
+   "ip14pm|uvdoc|homr": [
+    34.1,
+    28.3,
+    40.4
+   ],
+   "ip14pm|uvdoc|audiveris": [
+    74.5,
+    68.7,
+    80.0
+   ],
+   "ip14pm|uvdoc|smt": [
+    59.3,
+    52.0,
+    66.9
+   ],
+   "ip14pm|uvdoc_orot|homr": [
+    12.9,
+    9.9,
+    16.3
+   ],
+   "ip14pm|uvdoc_orot|audiveris": [
+    60.4,
+    55.6,
+    65.3
+   ],
+   "ip14pm|doctr|homr": [
+    42.6,
+    36.8,
+    48.4
+   ],
+   "ip14pm|doctr|audiveris": [
+    85.2,
+    82.1,
+    88.2
+   ],
+   "ip14pm|doctr|smt": [
+    65.3,
+    59.0,
+    71.4
+   ],
+   "ip14pm|doctr_orot|homr": [
+    22.8,
+    19.5,
+    26.2
+   ],
+   "ip14pm|doctr_orot|audiveris": [
+    77.6,
+    74.2,
+    80.8
+   ],
+   "ip14pm|docgeonet|homr": [
+    40.8,
+    35.4,
+    46.8
+   ],
+   "ip14pm|docgeonet|audiveris": [
+    83.6,
+    80.2,
+    86.9
+   ],
+   "ip14pm|docgeonet|smt": [
+    63.0,
+    55.8,
+    70.1
+   ],
+   "ip14pm|docgeonet_orot|homr": [
+    20.6,
+    17.0,
+    24.5
+   ],
+   "ip14pm|docgeonet_orot|audiveris": [
+    75.9,
+    73.0,
+    78.6
+   ],
+   "ip14pm|v1|homr": [
+    47.9,
+    42.6,
+    53.2
+   ],
+   "ip14pm|v1|audiveris": [
+    69.9,
+    65.0,
+    74.4
+   ],
+   "ip14pm|v1|smt": [
+    72.9,
+    68.3,
+    77.2
+   ],
+   "ip14pm|oracle_rot|homr": [
+    27.3,
+    23.2,
+    31.4
+   ],
+   "ip14pm|oracle_rot|audiveris": [
+    55.4,
+    50.5,
+    60.0
+   ],
+   "ip14pm|oracle_rot|smt": [
+    62.6,
+    58.3,
+    67.0
+   ],
+   "x12sp|v2|homr": [
+    14.3,
+    9.6,
+    19.9
+   ],
+   "x12sp|v2|audiveris": [
+    45.4,
+    39.9,
+    51.3
+   ],
+   "x12sp|v2|smt": [
+    52.8,
+    45.5,
+    60.3
+   ],
+   "x12sp|oracle_rect|homr": [
+    8.0,
+    5.2,
+    11.1
+   ],
+   "x12sp|oracle_rect|audiveris": [
+    40.3,
+    34.0,
+    46.2
+   ],
+   "x12sp|oracle_rect|smt": [
+    31.9,
+    23.2,
+    40.9
+   ],
+   "x12sp|uvdoc|homr": [
+    85.0,
+    79.6,
+    89.6
+   ],
+   "x12sp|uvdoc|audiveris": [
+    99.9,
+    99.7,
+    100.0
+   ],
+   "x12sp|uvdoc|smt": [
+    102.7,
+    98.8,
+    107.6
+   ],
+   "x12sp|uvdoc_orot|homr": [
+    46.8,
+    41.2,
+    52.5
+   ],
+   "x12sp|uvdoc_orot|audiveris": [
+    97.4,
+    96.1,
+    98.5
+   ],
+   "x12sp|doctr|homr": [
+    86.1,
+    81.4,
+    90.5
+   ],
+   "x12sp|doctr|audiveris": [
+    99.5,
+    99.1,
+    99.8
+   ],
+   "x12sp|doctr|smt": [
+    100.9,
+    98.1,
+    104.4
+   ],
+   "x12sp|doctr_orot|homr": [
+    41.1,
+    36.3,
+    46.1
+   ],
+   "x12sp|doctr_orot|audiveris": [
+    96.0,
+    94.0,
+    97.7
+   ],
+   "x12sp|docgeonet|homr": [
+    84.8,
+    80.4,
+    88.8
+   ],
+   "x12sp|docgeonet|audiveris": [
+    99.1,
+    98.5,
+    99.5
+   ],
+   "x12sp|docgeonet|smt": [
+    103.4,
+    99.8,
+    107.9
+   ],
+   "x12sp|docgeonet_orot|homr": [
+    43.3,
+    37.9,
+    48.7
+   ],
+   "x12sp|docgeonet_orot|audiveris": [
+    97.0,
+    95.2,
+    98.5
+   ],
+   "x12sp|v1|homr": [
+    83.2,
+    78.9,
+    87.0
+   ],
+   "x12sp|v1|audiveris": [
+    93.1,
+    90.5,
+    95.6
+   ],
+   "x12sp|v1|smt": [
+    94.5,
+    91.4,
+    97.8
+   ],
+   "sn20|v2|homr": [
+    15.6,
+    11.9,
+    20.1
+   ],
+   "sn20|v2|audiveris": [
+    59.1,
+    52.7,
+    65.4
+   ],
+   "sn20|v2|smt": [
+    35.3,
+    28.1,
+    43.3
+   ],
+   "sn20|oracle_rect|homr": [
+    10.3,
+    7.6,
+    13.1
+   ],
+   "sn20|oracle_rect|audiveris": [
+    60.3,
+    53.8,
+    66.7
+   ],
+   "sn20|oracle_rect|smt": [
+    27.3,
+    20.2,
+    35.0
+   ],
+   "sn20|uvdoc|homr": [
+    60.0,
+    54.8,
+    65.5
+   ],
+   "sn20|uvdoc|audiveris": [
+    93.5,
+    91.6,
+    95.2
+   ],
+   "sn20|uvdoc|smt": [
+    88.4,
+    85.3,
+    92.0
+   ],
+   "sn20|uvdoc_orot|homr": [
+    28.5,
+    24.6,
+    33.1
+   ],
+   "sn20|uvdoc_orot|audiveris": [
+    93.0,
+    90.4,
+    94.9
+   ],
+   "sn20|doctr|homr": [
+    58.9,
+    53.0,
+    64.6
+   ],
+   "sn20|doctr|audiveris": [
+    95.4,
+    93.9,
+    96.6
+   ],
+   "sn20|doctr|smt": [
+    85.7,
+    81.8,
+    89.8
+   ],
+   "sn20|doctr_orot|homr": [
+    26.2,
+    23.3,
+    29.3
+   ],
+   "sn20|doctr_orot|audiveris": [
+    94.2,
+    92.5,
+    95.7
+   ],
+   "sn20|docgeonet|homr": [
+    58.7,
+    53.3,
+    64.0
+   ],
+   "sn20|docgeonet|audiveris": [
+    95.2,
+    93.5,
+    96.7
+   ],
+   "sn20|docgeonet|smt": [
+    86.5,
+    84.0,
+    89.0
+   ],
+   "sn20|docgeonet_orot|homr": [
+    28.9,
+    25.2,
+    32.6
+   ],
+   "sn20|docgeonet_orot|audiveris": [
+    93.3,
+    90.9,
+    95.4
+   ],
+   "sn20|v1|homr": [
+    60.6,
+    55.9,
+    65.4
+   ],
+   "sn20|v1|audiveris": [
+    88.6,
+    85.1,
+    91.6
+   ],
+   "sn20|v1|smt": [
+    87.5,
+    82.7,
+    92.6
+   ]
+  },
+  "paired": {
+   "ip14pm|v2-uvdoc|homr": {
+    "diff": -19.3,
+    "lo": -26.3,
+    "hi": -12.4,
+    "n": 160
+   },
+   "ip14pm|v2-uvdoc|audiveris": {
+    "diff": -35.3,
+    "lo": -42.0,
+    "hi": -28.0,
+    "n": 160
+   },
+   "ip14pm|v2-uvdoc|smt": {
+    "diff": -23.7,
+    "lo": -30.4,
+    "hi": -16.8,
+    "n": 160
+   },
+   "ip14pm|v2-doctr|homr": {
+    "diff": -27.8,
+    "lo": -34.5,
+    "hi": -21.1,
+    "n": 160
+   },
+   "ip14pm|v2-doctr|audiveris": {
+    "diff": -46.0,
+    "lo": -51.7,
+    "hi": -39.5,
+    "n": 160
+   },
+   "ip14pm|v2-doctr|smt": {
+    "diff": -29.7,
+    "lo": -36.8,
+    "hi": -22.7,
+    "n": 160
+   },
+   "ip14pm|v2-docgeonet|homr": {
+    "diff": -25.9,
+    "lo": -32.7,
+    "hi": -19.3,
+    "n": 160
+   },
+   "ip14pm|v2-docgeonet|audiveris": {
+    "diff": -44.4,
+    "lo": -50.2,
+    "hi": -37.6,
+    "n": 160
+   },
+   "ip14pm|v2-docgeonet|smt": {
+    "diff": -27.4,
+    "lo": -34.0,
+    "hi": -20.7,
+    "n": 160
+   },
+   "ip14pm|v2-uvdoc_orot|homr": {
+    "diff": 1.9,
+    "lo": -2.1,
+    "hi": 6.2,
+    "n": 160
+   },
+   "ip14pm|v2-uvdoc_orot|audiveris": {
+    "diff": -21.2,
+    "lo": -27.7,
+    "hi": -14.8,
+    "n": 160
+   },
+   "ip14pm|v2-doctr_orot|homr": {
+    "diff": -8.0,
+    "lo": -12.2,
+    "hi": -3.6,
+    "n": 160
+   },
+   "ip14pm|v2-doctr_orot|audiveris": {
+    "diff": -38.4,
+    "lo": -44.1,
+    "hi": -32.1,
+    "n": 160
+   },
+   "ip14pm|v2-docgeonet_orot|homr": {
+    "diff": -5.7,
+    "lo": -10.4,
+    "hi": -1.0,
+    "n": 160
+   },
+   "ip14pm|v2-docgeonet_orot|audiveris": {
+    "diff": -36.7,
+    "lo": -41.8,
+    "hi": -31.0,
+    "n": 160
+   },
+   "x12sp|v2-uvdoc|homr": {
+    "diff": -70.7,
+    "lo": -77.8,
+    "hi": -62.6,
+    "n": 160
+   },
+   "x12sp|v2-uvdoc|audiveris": {
+    "diff": -54.4,
+    "lo": -60.2,
+    "hi": -48.5,
+    "n": 160
+   },
+   "x12sp|v2-uvdoc|smt": {
+    "diff": -49.8,
+    "lo": -58.3,
+    "hi": -41.9,
+    "n": 160
+   },
+   "x12sp|v2-doctr|homr": {
+    "diff": -71.8,
+    "lo": -78.3,
+    "hi": -64.2,
+    "n": 160
+   },
+   "x12sp|v2-doctr|audiveris": {
+    "diff": -54.0,
+    "lo": -60.0,
+    "hi": -48.4,
+    "n": 160
+   },
+   "x12sp|v2-doctr|smt": {
+    "diff": -48.1,
+    "lo": -55.0,
+    "hi": -41.5,
+    "n": 160
+   },
+   "x12sp|v2-docgeonet|homr": {
+    "diff": -70.5,
+    "lo": -76.5,
+    "hi": -63.4,
+    "n": 160
+   },
+   "x12sp|v2-docgeonet|audiveris": {
+    "diff": -53.6,
+    "lo": -59.4,
+    "hi": -48.1,
+    "n": 160
+   },
+   "x12sp|v2-docgeonet|smt": {
+    "diff": -50.6,
+    "lo": -59.4,
+    "hi": -42.1,
+    "n": 160
+   },
+   "x12sp|v2-uvdoc_orot|homr": {
+    "diff": -32.5,
+    "lo": -40.3,
+    "hi": -24.0,
+    "n": 160
+   },
+   "x12sp|v2-uvdoc_orot|audiveris": {
+    "diff": -52.0,
+    "lo": -57.7,
+    "hi": -46.2,
+    "n": 160
+   },
+   "x12sp|v2-doctr_orot|homr": {
+    "diff": -26.8,
+    "lo": -34.1,
+    "hi": -19.1,
+    "n": 160
+   },
+   "x12sp|v2-doctr_orot|audiveris": {
+    "diff": -50.6,
+    "lo": -55.9,
+    "hi": -45.1,
+    "n": 160
+   },
+   "x12sp|v2-docgeonet_orot|homr": {
+    "diff": -28.9,
+    "lo": -36.7,
+    "hi": -21.0,
+    "n": 160
+   },
+   "x12sp|v2-docgeonet_orot|audiveris": {
+    "diff": -51.6,
+    "lo": -57.1,
+    "hi": -46.2,
+    "n": 160
+   },
+   "sn20|v2-uvdoc|homr": {
+    "diff": -44.4,
+    "lo": -50.0,
+    "hi": -37.9,
+    "n": 160
+   },
+   "sn20|v2-uvdoc|audiveris": {
+    "diff": -34.4,
+    "lo": -40.4,
+    "hi": -28.5,
+    "n": 160
+   },
+   "sn20|v2-uvdoc|smt": {
+    "diff": -53.1,
+    "lo": -59.4,
+    "hi": -46.1,
+    "n": 160
+   },
+   "sn20|v2-doctr|homr": {
+    "diff": -43.3,
+    "lo": -49.6,
+    "hi": -36.6,
+    "n": 160
+   },
+   "sn20|v2-doctr|audiveris": {
+    "diff": -36.3,
+    "lo": -42.5,
+    "hi": -29.7,
+    "n": 160
+   },
+   "sn20|v2-doctr|smt": {
+    "diff": -50.4,
+    "lo": -55.9,
+    "hi": -44.8,
+    "n": 160
+   },
+   "sn20|v2-docgeonet|homr": {
+    "diff": -43.1,
+    "lo": -49.1,
+    "hi": -36.7,
+    "n": 160
+   },
+   "sn20|v2-docgeonet|audiveris": {
+    "diff": -36.1,
+    "lo": -41.8,
+    "hi": -30.3,
+    "n": 160
+   },
+   "sn20|v2-docgeonet|smt": {
+    "diff": -51.2,
+    "lo": -57.0,
+    "hi": -45.1,
+    "n": 160
+   },
+   "sn20|v2-uvdoc_orot|homr": {
+    "diff": -12.9,
+    "lo": -18.2,
+    "hi": -8.1,
+    "n": 160
+   },
+   "sn20|v2-uvdoc_orot|audiveris": {
+    "diff": -33.9,
+    "lo": -39.8,
+    "hi": -27.8,
+    "n": 160
+   },
+   "sn20|v2-doctr_orot|homr": {
+    "diff": -10.6,
+    "lo": -14.4,
+    "hi": -6.2,
+    "n": 160
+   },
+   "sn20|v2-doctr_orot|audiveris": {
+    "diff": -35.1,
+    "lo": -41.2,
+    "hi": -28.7,
+    "n": 160
+   },
+   "sn20|v2-docgeonet_orot|homr": {
+    "diff": -13.3,
+    "lo": -18.0,
+    "hi": -7.8,
+    "n": 160
+   },
+   "sn20|v2-docgeonet_orot|audiveris": {
+    "diff": -34.2,
+    "lo": -39.3,
+    "hi": -28.8,
+    "n": 160
+   }
+  },
+  "fail": {
+   "ip14pm|v2|homr": 3,
+   "ip14pm|v2|audiveris": 12,
+   "ip14pm|v2|smt": 0,
+   "ip14pm|oracle_rect|homr": 2,
+   "ip14pm|oracle_rect|audiveris": 10,
+   "ip14pm|oracle_rect|smt": 0,
+   "ip14pm|uvdoc|homr": 20,
+   "ip14pm|uvdoc|audiveris": 51,
+   "ip14pm|uvdoc|smt": 0,
+   "ip14pm|uvdoc_orot|homr": 2,
+   "ip14pm|uvdoc_orot|audiveris": 30,
+   "ip14pm|doctr|homr": 18,
+   "ip14pm|doctr|audiveris": 58,
+   "ip14pm|doctr|smt": 0,
+   "ip14pm|doctr_orot|homr": 3,
+   "ip14pm|doctr_orot|audiveris": 37,
+   "ip14pm|docgeonet|homr": 19,
+   "ip14pm|docgeonet|audiveris": 54,
+   "ip14pm|docgeonet|smt": 0,
+   "ip14pm|docgeonet_orot|homr": 3,
+   "ip14pm|docgeonet_orot|audiveris": 41,
+   "ip14pm|v1|homr": 17,
+   "ip14pm|v1|audiveris": 58,
+   "ip14pm|v1|smt": 0,
+   "ip14pm|oracle_rot|homr": 5,
+   "ip14pm|oracle_rot|audiveris": 36,
+   "ip14pm|oracle_rot|smt": 0,
+   "x12sp|v2|homr": 1,
+   "x12sp|v2|audiveris": 13,
+   "x12sp|v2|smt": 0,
+   "x12sp|oracle_rect|homr": 1,
+   "x12sp|oracle_rect|audiveris": 5,
+   "x12sp|oracle_rect|smt": 0,
+   "x12sp|uvdoc|homr": 49,
+   "x12sp|uvdoc|audiveris": 153,
+   "x12sp|uvdoc|smt": 0,
+   "x12sp|uvdoc_orot|homr": 10,
+   "x12sp|uvdoc_orot|audiveris": 134,
+   "x12sp|doctr|homr": 51,
+   "x12sp|doctr|audiveris": 141,
+   "x12sp|doctr|smt": 0,
+   "x12sp|doctr_orot|homr": 11,
+   "x12sp|doctr_orot|audiveris": 115,
+   "x12sp|docgeonet|homr": 51,
+   "x12sp|docgeonet|audiveris": 141,
+   "x12sp|docgeonet|smt": 0,
+   "x12sp|docgeonet_orot|homr": 8,
+   "x12sp|docgeonet_orot|audiveris": 121,
+   "x12sp|v1|homr": 30,
+   "x12sp|v1|audiveris": 100,
+   "x12sp|v1|smt": 0,
+   "sn20|v2|homr": 3,
+   "sn20|v2|audiveris": 8,
+   "sn20|v2|smt": 0,
+   "sn20|oracle_rect|homr": 2,
+   "sn20|oracle_rect|audiveris": 12,
+   "sn20|oracle_rect|smt": 0,
+   "sn20|uvdoc|homr": 18,
+   "sn20|uvdoc|audiveris": 75,
+   "sn20|uvdoc|smt": 0,
+   "sn20|uvdoc_orot|homr": 8,
+   "sn20|uvdoc_orot|audiveris": 72,
+   "sn20|doctr|homr": 17,
+   "sn20|doctr|audiveris": 72,
+   "sn20|doctr|smt": 0,
+   "sn20|doctr_orot|homr": 6,
+   "sn20|doctr_orot|audiveris": 66,
+   "sn20|docgeonet|homr": 14,
+   "sn20|docgeonet|audiveris": 72,
+   "sn20|docgeonet|smt": 0,
+   "sn20|docgeonet_orot|homr": 2,
+   "sn20|docgeonet_orot|audiveris": 59,
+   "sn20|v1|homr": 15,
+   "sn20|v1|audiveris": 93,
+   "sn20|v1|smt": 0
+  },
+  "scans": {
+   "ip14pm|v2|homr": 7.0,
+   "ip14pm|v2|audiveris": 52.8,
+   "ip14pm|v2|smt": 32.1,
+   "ip14pm|oracle_rect|homr": 5.7,
+   "ip14pm|oracle_rect|audiveris": 51.4,
+   "ip14pm|oracle_rect|smt": 29.8,
+   "ip14pm|uvdoc|homr": 10.0,
+   "ip14pm|uvdoc|audiveris": 76.4,
+   "ip14pm|uvdoc|smt": 26.5,
+   "ip14pm|uvdoc_orot|homr": 10.0,
+   "ip14pm|uvdoc_orot|audiveris": 76.4,
+   "ip14pm|doctr|homr": 17.7,
+   "ip14pm|doctr|audiveris": 82.7,
+   "ip14pm|doctr|smt": 38.7,
+   "ip14pm|doctr_orot|homr": 17.7,
+   "ip14pm|doctr_orot|audiveris": 82.7,
+   "ip14pm|docgeonet|homr": 14.8,
+   "ip14pm|docgeonet|audiveris": 86.1,
+   "ip14pm|docgeonet|smt": 40.0,
+   "ip14pm|docgeonet_orot|homr": 14.8,
+   "ip14pm|docgeonet_orot|audiveris": 86.1,
+   "ip14pm|v1|homr": 5.7,
+   "ip14pm|v1|audiveris": 51.4,
+   "ip14pm|v1|smt": 29.9,
+   "ip14pm|oracle_rot|homr": 5.7,
+   "ip14pm|oracle_rot|audiveris": 51.4,
+   "ip14pm|oracle_rot|smt": 29.9,
+   "x12sp|v2|homr": 11.3,
+   "x12sp|v2|audiveris": 29.9,
+   "x12sp|v2|smt": 30.6,
+   "x12sp|oracle_rect|homr": 53.5,
+   "x12sp|oracle_rect|audiveris": 62.7,
+   "x12sp|oracle_rect|smt": 64.3,
+   "x12sp|uvdoc|homr": 52.2,
+   "x12sp|uvdoc|audiveris": 82.2,
+   "x12sp|uvdoc|smt": 68.4,
+   "x12sp|uvdoc_orot|homr": 7.9,
+   "x12sp|uvdoc_orot|audiveris": 72.8,
+   "x12sp|doctr|homr": 53.9,
+   "x12sp|doctr|audiveris": 87.9,
+   "x12sp|doctr|smt": 75.9,
+   "x12sp|doctr_orot|homr": 23.1,
+   "x12sp|doctr_orot|audiveris": 81.7,
+   "x12sp|docgeonet|homr": 54.7,
+   "x12sp|docgeonet|audiveris": 85.3,
+   "x12sp|docgeonet|smt": 77.5,
+   "x12sp|docgeonet_orot|homr": 17.3,
+   "x12sp|docgeonet_orot|audiveris": 74.1,
+   "x12sp|v1|homr": 53.5,
+   "x12sp|v1|audiveris": 62.7,
+   "x12sp|v1|smt": 64.8,
+   "sn20|v2|homr": 19.9,
+   "sn20|v2|audiveris": 51.5,
+   "sn20|v2|smt": 34.7,
+   "sn20|oracle_rect|homr": 19.8,
+   "sn20|oracle_rect|audiveris": 52.8,
+   "sn20|oracle_rect|smt": 44.0,
+   "sn20|uvdoc|homr": 20.0,
+   "sn20|uvdoc|audiveris": 82.7,
+   "sn20|uvdoc|smt": 42.3,
+   "sn20|uvdoc_orot|homr": 6.3,
+   "sn20|uvdoc_orot|audiveris": 81.6,
+   "sn20|doctr|homr": 33.5,
+   "sn20|doctr|audiveris": 94.9,
+   "sn20|doctr|smt": 54.3,
+   "sn20|doctr_orot|homr": 22.2,
+   "sn20|doctr_orot|audiveris": 94.3,
+   "sn20|docgeonet|homr": 54.3,
+   "sn20|docgeonet|audiveris": 95.3,
+   "sn20|docgeonet|smt": 55.1,
+   "sn20|docgeonet_orot|homr": 39.9,
+   "sn20|docgeonet_orot|audiveris": 95.1,
+   "sn20|v1|homr": 19.8,
+   "sn20|v1|audiveris": 52.8,
+   "sn20|v1|smt": 41.2
+  },
+  "bycond": {
+   "ip14pm|v2|homr": {
+    "bong": 5.2,
+    "den_ban": 16.2,
+    "nen_roi": 12.7,
+    "nghieng": 33.2,
+    "sang": 6.9
+   },
+   "ip14pm|v2|audiveris": {
+    "bong": 23.5,
+    "den_ban": 25.0,
+    "nen_roi": 63.7,
+    "nghieng": 68.9,
+    "sang": 14.9
+   },
+   "ip14pm|v2|smt": {
+    "bong": 28.0,
+    "den_ban": 28.0,
+    "nen_roi": 38.3,
+    "nghieng": 56.5,
+    "sang": 27.2
+   },
+   "ip14pm|oracle_rect|homr": {
+    "bong": 5.0,
+    "den_ban": 6.5,
+    "nen_roi": 5.8,
+    "nghieng": 14.5,
+    "sang": 5.1
+   },
+   "ip14pm|oracle_rect|audiveris": {
+    "bong": 21.6,
+    "den_ban": 21.9,
+    "nen_roi": 56.6,
+    "nghieng": 44.3,
+    "sang": 13.6
+   },
+   "ip14pm|oracle_rect|smt": {
+    "bong": 30.1,
+    "den_ban": 26.2,
+    "nen_roi": 25.5,
+    "nghieng": 40.1,
+    "sang": 26.5
+   },
+   "ip14pm|uvdoc|homr": {
+    "bong": 37.5,
+    "den_ban": 40.7,
+    "nen_roi": 10.2,
+    "nghieng": 42.0,
+    "sang": 40.2
+   },
+   "ip14pm|uvdoc|audiveris": {
+    "bong": 60.1,
+    "den_ban": 67.0,
+    "nen_roi": 89.9,
+    "nghieng": 98.2,
+    "sang": 57.2
+   },
+   "ip14pm|uvdoc|smt": {
+    "bong": 58.0,
+    "den_ban": 55.6,
+    "nen_roi": 64.0,
+    "nghieng": 64.3,
+    "sang": 54.5
+   },
+   "ip14pm|uvdoc_orot|homr": {
+    "bong": 4.9,
+    "den_ban": 6.1,
+    "nen_roi": 6.8,
+    "nghieng": 42.0,
+    "sang": 4.9
+   },
+   "ip14pm|uvdoc_orot|audiveris": {
+    "bong": 36.6,
+    "den_ban": 50.6,
+    "nen_roi": 89.9,
+    "nghieng": 98.2,
+    "sang": 26.4
+   },
+   "ip14pm|doctr|homr": {
+    "bong": 38.1,
+    "den_ban": 39.9,
+    "nen_roi": 28.8,
+    "nghieng": 66.6,
+    "sang": 39.6
+   },
+   "ip14pm|doctr|audiveris": {
+    "bong": 81.0,
+    "den_ban": 78.2,
+    "nen_roi": 96.9,
+    "nghieng": 98.2,
+    "sang": 71.9
+   },
+   "ip14pm|doctr|smt": {
+    "bong": 63.1,
+    "den_ban": 57.6,
+    "nen_roi": 76.4,
+    "nghieng": 72.4,
+    "sang": 57.0
+   },
+   "ip14pm|doctr_orot|homr": {
+    "bong": 9.3,
+    "den_ban": 5.7,
+    "nen_roi": 25.6,
+    "nghieng": 67.1,
+    "sang": 6.5
+   },
+   "ip14pm|doctr_orot|audiveris": {
+    "bong": 69.7,
+    "den_ban": 68.9,
+    "nen_roi": 97.3,
+    "nghieng": 98.2,
+    "sang": 53.9
+   },
+   "ip14pm|docgeonet|homr": {
+    "bong": 38.2,
+    "den_ban": 42.4,
+    "nen_roi": 30.4,
+    "nghieng": 52.5,
+    "sang": 40.3
+   },
+   "ip14pm|docgeonet|audiveris": {
+    "bong": 77.5,
+    "den_ban": 70.6,
+    "nen_roi": 96.3,
+    "nghieng": 97.1,
+    "sang": 76.4
+   },
+   "ip14pm|docgeonet|smt": {
+    "bong": 61.2,
+    "den_ban": 57.3,
+    "nen_roi": 77.9,
+    "nghieng": 69.0,
+    "sang": 49.9
+   },
+   "ip14pm|docgeonet_orot|homr": {
+    "bong": 7.6,
+    "den_ban": 9.7,
+    "nen_roi": 27.1,
+    "nghieng": 52.5,
+    "sang": 6.0
+   },
+   "ip14pm|docgeonet_orot|audiveris": {
+    "bong": 68.5,
+    "den_ban": 55.3,
+    "nen_roi": 96.4,
+    "nghieng": 97.1,
+    "sang": 61.9
+   },
+   "ip14pm|v1|homr": {
+    "bong": 40.8,
+    "den_ban": 40.3,
+    "nen_roi": 34.9,
+    "nghieng": 75.4,
+    "sang": 48.3
+   },
+   "ip14pm|v1|audiveris": {
+    "bong": 74.6,
+    "den_ban": 53.6,
+    "nen_roi": 78.2,
+    "nghieng": 97.7,
+    "sang": 45.3
+   },
+   "ip14pm|v1|smt": {
+    "bong": 69.8,
+    "den_ban": 57.4,
+    "nen_roi": 91.9,
+    "nghieng": 97.6,
+    "sang": 47.6
+   },
+   "ip14pm|oracle_rot|homr": {
+    "bong": 10.5,
+    "den_ban": 6.3,
+    "nen_roi": 31.4,
+    "nghieng": 75.4,
+    "sang": 13.0
+   },
+   "ip14pm|oracle_rot|audiveris": {
+    "bong": 57.1,
+    "den_ban": 31.2,
+    "nen_roi": 76.5,
+    "nghieng": 97.7,
+    "sang": 14.5
+   },
+   "ip14pm|oracle_rot|smt": {
+    "bong": 59.7,
+    "den_ban": 38.0,
+    "nen_roi": 91.3,
+    "nghieng": 97.6,
+    "sang": 26.4
+   },
+   "x12sp|v2|homr": {
+    "bong": 7.8,
+    "den_ban": 16.3,
+    "nen_roi": 10.6,
+    "nghieng": 27.6,
+    "sang": 9.3
+   },
+   "x12sp|v2|audiveris": {
+    "bong": 20.7,
+    "den_ban": 55.1,
+    "nen_roi": 54.6,
+    "nghieng": 72.1,
+    "sang": 24.7
+   },
+   "x12sp|v2|smt": {
+    "bong": 34.4,
+    "den_ban": 69.7,
+    "nen_roi": 33.9,
+    "nghieng": 53.3,
+    "sang": 72.9
+   },
+   "x12sp|oracle_rect|homr": {
+    "bong": 5.3,
+    "den_ban": 6.1,
+    "nen_roi": 5.6,
+    "nghieng": 16.9,
+    "sang": 6.0
+   },
+   "x12sp|oracle_rect|audiveris": {
+    "bong": 18.4,
+    "den_ban": 48.3,
+    "nen_roi": 49.3,
+    "nghieng": 66.6,
+    "sang": 18.6
+   },
+   "x12sp|oracle_rect|smt": {
+    "bong": 35.6,
+    "den_ban": 26.1,
+    "nen_roi": 30.4,
+    "nghieng": 41.4,
+    "sang": 25.7
+   },
+   "x12sp|uvdoc|homr": {
+    "bong": 95.6,
+    "den_ban": 91.2,
+    "nen_roi": 89.1,
+    "nghieng": 71.8,
+    "sang": 77.4
+   },
+   "x12sp|uvdoc|audiveris": {
+    "bong": 99.7,
+    "den_ban": 100.0,
+    "nen_roi": 99.8,
+    "nghieng": 99.9,
+    "sang": 100.0
+   },
+   "x12sp|uvdoc|smt": {
+    "bong": 105.4,
+    "den_ban": 100.9,
+    "nen_roi": 105.6,
+    "nghieng": 103.9,
+    "sang": 97.7
+   },
+   "x12sp|uvdoc_orot|homr": {
+    "bong": 10.3,
+    "den_ban": 63.7,
+    "nen_roi": 53.4,
+    "nghieng": 72.6,
+    "sang": 34.1
+   },
+   "x12sp|uvdoc_orot|audiveris": {
+    "bong": 87.6,
+    "den_ban": 100.0,
+    "nen_roi": 99.6,
+    "nghieng": 99.9,
+    "sang": 99.9
+   },
+   "x12sp|doctr|homr": {
+    "bong": 94.9,
+    "den_ban": 80.5,
+    "nen_roi": 92.9,
+    "nghieng": 85.5,
+    "sang": 77.1
+   },
+   "x12sp|doctr|audiveris": {
+    "bong": 98.8,
+    "den_ban": 99.9,
+    "nen_roi": 100.0,
+    "nghieng": 99.9,
+    "sang": 98.7
+   },
+   "x12sp|doctr|smt": {
+    "bong": 107.4,
+    "den_ban": 98.7,
+    "nen_roi": 100.7,
+    "nghieng": 101.7,
+    "sang": 96.2
+   },
+   "x12sp|doctr_orot|homr": {
+    "bong": 9.9,
+    "den_ban": 34.0,
+    "nen_roi": 46.0,
+    "nghieng": 86.0,
+    "sang": 29.7
+   },
+   "x12sp|doctr_orot|audiveris": {
+    "bong": 83.3,
+    "den_ban": 99.3,
+    "nen_roi": 100.0,
+    "nghieng": 99.9,
+    "sang": 97.4
+   },
+   "x12sp|docgeonet|homr": {
+    "bong": 95.2,
+    "den_ban": 79.1,
+    "nen_roi": 93.0,
+    "nghieng": 84.7,
+    "sang": 72.0
+   },
+   "x12sp|docgeonet|audiveris": {
+    "bong": 99.4,
+    "den_ban": 99.4,
+    "nen_roi": 100.0,
+    "nghieng": 100.0,
+    "sang": 96.6
+   },
+   "x12sp|docgeonet|smt": {
+    "bong": 111.1,
+    "den_ban": 99.3,
+    "nen_roi": 101.3,
+    "nghieng": 107.0,
+    "sang": 98.6
+   },
+   "x12sp|docgeonet_orot|homr": {
+    "bong": 13.2,
+    "den_ban": 39.0,
+    "nen_roi": 53.7,
+    "nghieng": 84.7,
+    "sang": 25.8
+   },
+   "x12sp|docgeonet_orot|audiveris": {
+    "bong": 89.5,
+    "den_ban": 99.5,
+    "nen_roi": 99.9,
+    "nghieng": 100.0,
+    "sang": 96.1
+   },
+   "x12sp|v1|homr": {
+    "bong": 94.2,
+    "den_ban": 83.6,
+    "nen_roi": 91.2,
+    "nghieng": 69.5,
+    "sang": 77.3
+   },
+   "x12sp|v1|audiveris": {
+    "bong": 98.1,
+    "den_ban": 86.8,
+    "nen_roi": 98.8,
+    "nghieng": 98.8,
+    "sang": 83.2
+   },
+   "x12sp|v1|smt": {
+    "bong": 105.9,
+    "den_ban": 84.3,
+    "nen_roi": 100.8,
+    "nghieng": 97.1,
+    "sang": 84.3
+   },
+   "sn20|v2|homr": {
+    "bong": 8.1,
+    "den_ban": 6.6,
+    "nen_roi": 12.6,
+    "nghieng": 41.7,
+    "sang": 9.0
+   },
+   "sn20|v2|audiveris": {
+    "bong": 42.9,
+    "den_ban": 52.9,
+    "nen_roi": 75.5,
+    "nghieng": 79.5,
+    "sang": 44.7
+   },
+   "sn20|v2|smt": {
+    "bong": 30.7,
+    "den_ban": 30.2,
+    "nen_roi": 38.6,
+    "nghieng": 46.0,
+    "sang": 31.0
+   },
+   "sn20|oracle_rect|homr": {
+    "bong": 4.8,
+    "den_ban": 7.2,
+    "nen_roi": 5.5,
+    "nghieng": 27.6,
+    "sang": 6.5
+   },
+   "sn20|oracle_rect|audiveris": {
+    "bong": 48.2,
+    "den_ban": 46.8,
+    "nen_roi": 82.0,
+    "nghieng": 76.4,
+    "sang": 48.0
+   },
+   "sn20|oracle_rect|smt": {
+    "bong": 26.1,
+    "den_ban": 26.1,
+    "nen_roi": 24.8,
+    "nghieng": 33.7,
+    "sang": 26.0
+   },
+   "sn20|uvdoc|homr": {
+    "bong": 46.6,
+    "den_ban": 38.9,
+    "nen_roi": 87.2,
+    "nghieng": 82.1,
+    "sang": 45.2
+   },
+   "sn20|uvdoc|audiveris": {
+    "bong": 91.4,
+    "den_ban": 95.2,
+    "nen_roi": 96.4,
+    "nghieng": 99.9,
+    "sang": 84.5
+   },
+   "sn20|uvdoc|smt": {
+    "bong": 87.5,
+    "den_ban": 78.1,
+    "nen_roi": 94.0,
+    "nghieng": 103.1,
+    "sang": 79.2
+   },
+   "sn20|uvdoc_orot|homr": {
+    "bong": 10.9,
+    "den_ban": 12.0,
+    "nen_roi": 16.9,
+    "nghieng": 82.5,
+    "sang": 20.5
+   },
+   "sn20|uvdoc_orot|audiveris": {
+    "bong": 93.5,
+    "den_ban": 91.7,
+    "nen_roi": 98.6,
+    "nghieng": 99.9,
+    "sang": 81.1
+   },
+   "sn20|doctr|homr": {
+    "bong": 42.6,
+    "den_ban": 37.3,
+    "nen_roi": 89.8,
+    "nghieng": 83.5,
+    "sang": 41.4
+   },
+   "sn20|doctr|audiveris": {
+    "bong": 94.1,
+    "den_ban": 96.6,
+    "nen_roi": 96.5,
+    "nghieng": 99.4,
+    "sang": 90.4
+   },
+   "sn20|doctr|smt": {
+    "bong": 76.4,
+    "den_ban": 70.0,
+    "nen_roi": 93.5,
+    "nghieng": 106.6,
+    "sang": 82.2
+   },
+   "sn20|doctr_orot|homr": {
+    "bong": 7.7,
+    "den_ban": 10.2,
+    "nen_roi": 20.2,
+    "nghieng": 83.5,
+    "sang": 9.2
+   },
+   "sn20|doctr_orot|audiveris": {
+    "bong": 92.8,
+    "den_ban": 92.7,
+    "nen_roi": 95.6,
+    "nghieng": 99.4,
+    "sang": 90.7
+   },
+   "sn20|docgeonet|homr": {
+    "bong": 46.8,
+    "den_ban": 38.5,
+    "nen_roi": 90.7,
+    "nghieng": 74.1,
+    "sang": 43.2
+   },
+   "sn20|docgeonet|audiveris": {
+    "bong": 94.5,
+    "den_ban": 96.0,
+    "nen_roi": 96.2,
+    "nghieng": 99.6,
+    "sang": 89.9
+   },
+   "sn20|docgeonet|smt": {
+    "bong": 79.0,
+    "den_ban": 70.9,
+    "nen_roi": 95.5,
+    "nghieng": 101.6,
+    "sang": 85.4
+   },
+   "sn20|docgeonet_orot|homr": {
+    "bong": 12.3,
+    "den_ban": 11.0,
+    "nen_roi": 34.9,
+    "nghieng": 74.6,
+    "sang": 11.6
+   },
+   "sn20|docgeonet_orot|audiveris": {
+    "bong": 90.3,
+    "den_ban": 91.0,
+    "nen_roi": 97.0,
+    "nghieng": 99.6,
+    "sang": 88.7
+   },
+   "sn20|v1|homr": {
+    "bong": 54.0,
+    "den_ban": 39.8,
+    "nen_roi": 89.9,
+    "nghieng": 76.0,
+    "sang": 43.5
+   },
+   "sn20|v1|audiveris": {
+    "bong": 91.2,
+    "den_ban": 83.9,
+    "nen_roi": 98.7,
+    "nghieng": 100.0,
+    "sang": 68.9
+   },
+   "sn20|v1|smt": {
+    "bong": 97.1,
+    "den_ban": 78.2,
+    "nen_roi": 102.0,
+    "nghieng": 98.7,
+    "sang": 61.5
+   }
+  },
+  "timing": {
+   "doctr": {
+    "median": 0.23,
+    "mean": 0.36,
+    "device": "cuda"
+   },
+   "docgeonet": {
+    "median": 0.24,
+    "mean": 0.31,
+    "device": "cuda"
+   }
+  },
+  "orient": {
+   "ip14pm": {
+    "n": 160,
+    "upright": 154,
+    "upside": 6,
+    "sideways": 0,
+    "osd_answered": 160,
+    "osd_s": 1.89,
+    "doctr_s": 0.027,
+    "staffrect": {
+     "flips": 0,
+     "fixed": 0,
+     "broken": 0,
+     "upright_after": 154,
+     "homr": 14.8,
+     "audiveris": 39.2,
+     "smt": 35.6
+    },
+    "osd": {
+     "flips": 60,
+     "fixed": 1,
+     "broken": 59,
+     "upright_after": 96,
+     "homr": 45.8,
+     "homr_p": {
+      "diff": 30.9,
+      "lo": 23.3,
+      "hi": 38.8,
+      "n": 160
+     },
+     "audiveris": 58.0,
+     "audiveris_p": {
+      "diff": 18.8,
+      "lo": 13.5,
+      "hi": 24.2,
+      "n": 160
+     },
+     "smt": 64.1,
+     "smt_p": {
+      "diff": 28.5,
+      "lo": 20.4,
+      "hi": 36.9,
+      "n": 160
+     }
+    },
+    "doctr": {
+     "flips": 43,
+     "fixed": 5,
+     "broken": 38,
+     "upright_after": 121,
+     "homr": 32.6,
+     "homr_p": {
+      "diff": 17.8,
+      "lo": 8.1,
+      "hi": 28.6,
+      "n": 160
+     },
+     "audiveris": 52.6,
+     "audiveris_p": {
+      "diff": 13.4,
+      "lo": 6.5,
+      "hi": 20.6,
+      "n": 160
+     },
+     "smt": 49.0,
+     "smt_p": {
+      "diff": 13.4,
+      "lo": 6.4,
+      "hi": 21.0,
+      "n": 160
+     }
+    },
+    "oracle_flip": {
+     "flips": 6,
+     "fixed": 6,
+     "broken": 0,
+     "upright_after": 160,
+     "homr": 12.9,
+     "homr_p": {
+      "diff": -1.9,
+      "lo": -3.9,
+      "hi": -0.5,
+      "n": 160
+     },
+     "audiveris": 38.8,
+     "audiveris_p": {
+      "diff": -0.4,
+      "lo": -0.9,
+      "hi": -0.0,
+      "n": 160
+     },
+     "smt": 33.4,
+     "smt_p": {
+      "diff": -2.2,
+      "lo": -4.6,
+      "hi": -0.5,
+      "n": 160
+     }
+    }
+   },
+   "x12sp": {
+    "n": 160,
+    "upright": 142,
+    "upside": 18,
+    "sideways": 0,
+    "osd_answered": 159,
+    "osd_s": 2.01,
+    "doctr_s": 0.028,
+    "staffrect": {
+     "flips": 0,
+     "fixed": 0,
+     "broken": 0,
+     "upright_after": 142,
+     "homr": 14.3,
+     "audiveris": 45.4,
+     "smt": 52.8
+    },
+    "osd": {
+     "flips": 64,
+     "fixed": 2,
+     "broken": 62,
+     "upright_after": 82,
+     "homr": 51.4,
+     "homr_p": {
+      "diff": 37.1,
+      "lo": 30.8,
+      "hi": 43.0,
+      "n": 160
+     },
+     "audiveris": 62.7,
+     "audiveris_p": {
+      "diff": 17.3,
+      "lo": 13.1,
+      "hi": 21.5,
+      "n": 160
+     },
+     "smt": 80.4,
+     "smt_p": {
+      "diff": 27.6,
+      "lo": 20.4,
+      "hi": 34.9,
+      "n": 160
+     }
+    },
+    "doctr": {
+     "flips": 46,
+     "fixed": 9,
+     "broken": 37,
+     "upright_after": 114,
+     "homr": 32.3,
+     "homr_p": {
+      "diff": 18.0,
+      "lo": 8.0,
+      "hi": 28.4,
+      "n": 160
+     },
+     "audiveris": 55.8,
+     "audiveris_p": {
+      "diff": 10.3,
+      "lo": 4.5,
+      "hi": 17.0,
+      "n": 160
+     },
+     "smt": 60.3,
+     "smt_p": {
+      "diff": 7.5,
+      "lo": 1.9,
+      "hi": 13.1,
+      "n": 160
+     }
+    },
+    "oracle_flip": {
+     "flips": 18,
+     "fixed": 18,
+     "broken": 0,
+     "upright_after": 160,
+     "homr": 10.2,
+     "homr_p": {
+      "diff": -4.1,
+      "lo": -7.6,
+      "hi": -1.5,
+      "n": 160
+     },
+     "audiveris": 44.6,
+     "audiveris_p": {
+      "diff": -0.8,
+      "lo": -1.6,
+      "hi": -0.2,
+      "n": 160
+     },
+     "smt": 50.2,
+     "smt_p": {
+      "diff": -2.7,
+      "lo": -5.5,
+      "hi": -0.4,
+      "n": 160
+     }
+    }
+   },
+   "sn20": {
+    "n": 160,
+    "upright": 150,
+    "upside": 9,
+    "sideways": 1,
+    "osd_answered": 160,
+    "osd_s": 1.41,
+    "doctr_s": 0.026,
+    "staffrect": {
+     "flips": 0,
+     "fixed": 0,
+     "broken": 0,
+     "upright_after": 150,
+     "homr": 15.6,
+     "audiveris": 59.1,
+     "smt": 35.3
+    },
+    "osd": {
+     "flips": 96,
+     "fixed": 3,
+     "broken": 92,
+     "upright_after": 61,
+     "homr": 65.1,
+     "homr_p": {
+      "diff": 49.5,
+      "lo": 38.5,
+      "hi": 59.5,
+      "n": 160
+     },
+     "audiveris": 79.3,
+     "audiveris_p": {
+      "diff": 20.2,
+      "lo": 14.3,
+      "hi": 26.3,
+      "n": 160
+     },
+     "smt": 79.2,
+     "smt_p": {
+      "diff": 43.9,
+      "lo": 31.7,
+      "hi": 55.8,
+      "n": 160
+     }
+    },
+    "doctr": {
+     "flips": 46,
+     "fixed": 5,
+     "broken": 41,
+     "upright_after": 114,
+     "homr": 37.5,
+     "homr_p": {
+      "diff": 21.9,
+      "lo": 9.9,
+      "hi": 34.3,
+      "n": 160
+     },
+     "audiveris": 70.2,
+     "audiveris_p": {
+      "diff": 11.1,
+      "lo": 4.5,
+      "hi": 18.3,
+      "n": 160
+     },
+     "smt": 50.5,
+     "smt_p": {
+      "diff": 15.2,
+      "lo": 5.4,
+      "hi": 25.2,
+      "n": 160
+     }
+    },
+    "oracle_flip": {
+     "flips": 9,
+     "fixed": 9,
+     "broken": 0,
+     "upright_after": 159,
+     "homr": 12.8,
+     "homr_p": {
+      "diff": -2.8,
+      "lo": -5.7,
+      "hi": -0.5,
+      "n": 160
+     },
+     "audiveris": 58.8,
+     "audiveris_p": {
+      "diff": -0.3,
+      "lo": -0.8,
+      "hi": 0.1,
+      "n": 160
+     },
+     "smt": 32.8,
+     "smt_p": {
+      "diff": -2.5,
+      "lo": -5.2,
+      "hi": -0.5,
+      "n": 160
+     }
+    }
+   }
+  }
+ },
+ "orientation_and_per_piece": {
+  "confusion": {
+   "ip14pm": {
+    "0": {
+     "0": 118,
+     "90": 10,
+     "180": 16,
+     "270": 10
+    },
+    "180": {
+     "0": 6,
+     "90": 0,
+     "180": 0,
+     "270": 0
+    }
+   },
+   "sn20": {
+    "0": {
+     "0": 90,
+     "90": 10,
+     "180": 50
+    },
+    "90": {
+     "0": 0,
+     "90": 0,
+     "180": 1
+    },
+    "180": {
+     "0": 4,
+     "90": 1,
+     "180": 4
+    }
+   },
+   "x12sp": {
+    "0": {
+     "0": 39,
+     "90": 20,
+     "180": 58,
+     "270": 25
+    },
+    "180": {
+     "0": 7,
+     "90": 2,
+     "180": 6,
+     "270": 3
+    }
+   }
+  },
+  "confusion_all": {
+   "0": {
+    "0": 247,
+    "90": 40,
+    "180": 124,
+    "270": 35
+   },
+   "90": {
+    "0": 0,
+    "90": 0,
+    "180": 1,
+    "270": 0
+   },
+   "180": {
+    "0": 17,
+    "90": 3,
+    "180": 10,
+    "270": 3
+   }
+  },
+  "by_sys": {
+   "2-3": {
+    "pages": 7,
+    "photos": 105,
+    "wrong": 25,
+    "upside": 24
+   },
+   "4-5": {
+    "pages": 14,
+    "photos": 210,
+    "wrong": 8,
+    "upside": 8
+   },
+   "6": {
+    "pages": 11,
+    "photos": 165,
+    "wrong": 1,
+    "upside": 1
+   }
+  },
+  "by_sys_phone": {
+   "2-3|ip14pm": 4,
+   "2-3|sn20": 9,
+   "2-3|x12sp": 12,
+   "4-5|ip14pm": 2,
+   "4-5|sn20": 1,
+   "4-5|x12sp": 5,
+   "6|ip14pm": 0,
+   "6|sn20": 0,
+   "6|x12sp": 1
+  },
+  "by_cond": {
+   "bong": {
+    "wrong": 3,
+    "n": 96
+   },
+   "den_ban": {
+    "wrong": 5,
+    "n": 96
+   },
+   "nen_roi": {
+    "wrong": 9,
+    "n": 96
+   },
+   "nghieng": {
+    "wrong": 15,
+    "n": 96
+   },
+   "sang": {
+    "wrong": 2,
+    "n": 96
+   }
+  },
+  "by_rot_in": {
+   "0": {
+    "n": 264,
+    "wrong": 17
+   },
+   "90": {
+    "n": 43,
+    "wrong": 3
+   },
+   "180": {
+    "n": 135,
+    "wrong": 11
+   },
+   "270": {
+    "n": 38,
+    "wrong": 3
+   }
+  },
+  "wrong_pages": {
+   "haydn_xvi12_1_p3": 7,
+   "bach_inv07_p2": 6,
+   "brahms_118_2_p6": 5,
+   "schoenberg_19_2_p1": 4,
+   "bach_inv09_p2": 3,
+   "haydn_xvi14_2_p2": 2,
+   "schoenberg_19_6_p1": 2,
+   "bach_inv11_p2": 1,
+   "brahms_118_2_p3": 1,
+   "haydn_xvi12_1_p1": 1
+  },
+  "lopo|ip14pm|homr": {
+   "v2_min": 13.9,
+   "v2_max": 16.3,
+   "v1_min": 45.2,
+   "v1_max": 50.7,
+   "improved_pieces": 13
+  },
+  "lopo|x12sp|homr": {
+   "v2_min": 12.6,
+   "v2_max": 15.8,
+   "v1_min": 82.3,
+   "v1_max": 84.5,
+   "improved_pieces": 13
+  },
+  "lopo|sn20|homr": {
+   "v2_min": 14.3,
+   "v2_max": 16.7,
+   "v1_min": 58.3,
+   "v1_max": 62.4,
+   "improved_pieces": 13
+  },
+  "lopo|ip14pm|audiveris": {
+   "v2_min": 38.1,
+   "v2_max": 40.4,
+   "v1_min": 68.1,
+   "v1_max": 71.6,
+   "improved_pieces": 13
+  },
+  "lopo|x12sp|audiveris": {
+   "v2_min": 44.1,
+   "v2_max": 46.8,
+   "v1_min": 92.8,
+   "v1_max": 94.7,
+   "improved_pieces": 13
+  },
+  "lopo|sn20|audiveris": {
+   "v2_min": 56.5,
+   "v2_max": 61.2,
+   "v1_min": 88.0,
+   "v1_max": 90.1,
+   "improved_pieces": 13
+  },
+  "lopo|ip14pm|smt": {
+   "v2_min": 30.0,
+   "v2_max": 38.6,
+   "v1_min": 71.0,
+   "v1_max": 74.1,
+   "improved_pieces": 13
+  },
+  "lopo|x12sp|smt": {
+   "v2_min": 49.1,
+   "v2_max": 55.3,
+   "v1_min": 93.9,
+   "v1_max": 95.6,
+   "improved_pieces": 12
+  },
+  "lopo|sn20|smt": {
+   "v2_min": 30.0,
+   "v2_max": 38.0,
+   "v1_min": 85.8,
+   "v1_max": 88.9,
+   "improved_pieces": 13
+  },
+  "per_piece": {
+   "ip14pm|homr": {
+    "bach_inv07": [
+     38.2,
+     11.9
+    ],
+    "bach_inv09": [
+     44.9,
+     9.6
+    ],
+    "bach_inv11": [
+     35.5,
+     17.9
+    ],
+    "bach_inv12": [
+     46.4,
+     24.5
+    ],
+    "brahms_118_2": [
+     35.7,
+     19.1
+    ],
+    "haydn_xvi12_1": [
+     58.4,
+     18.2
+    ],
+    "haydn_xvi12_2": [
+     45.2,
+     1.2
+    ],
+    "haydn_xvi14_2": [
+     43.8,
+     11.1
+    ],
+    "haydn_xvi22_1": [
+     62.0,
+     7.6
+    ],
+    "haydn_xvi30_3": [
+     48.7,
+     1.2
+    ],
+    "schoenberg_19_2": [
+     55.4,
+     23.7
+    ],
+    "schoenberg_19_6": [
+     35.0,
+     34.1
+    ],
+    "schumann_arabeske": [
+     54.9,
+     17.7
+    ]
+   },
+   "x12sp|homr": {
+    "bach_inv07": [
+     93.1,
+     20.0
+    ],
+    "bach_inv09": [
+     95.9,
+     10.0
+    ],
+    "bach_inv11": [
+     79.0,
+     0.5
+    ],
+    "bach_inv12": [
+     81.2,
+     0.0
+    ],
+    "brahms_118_2": [
+     86.6,
+     13.1
+    ],
+    "haydn_xvi12_1": [
+     69.7,
+     31.8
+    ],
+    "haydn_xvi12_2": [
+     83.8,
+     7.8
+    ],
+    "haydn_xvi14_2": [
+     84.9,
+     29.0
+    ],
+    "haydn_xvi22_1": [
+     79.5,
+     6.8
+    ],
+    "haydn_xvi30_3": [
+     89.7,
+     9.9
+    ],
+    "schoenberg_19_2": [
+     84.9,
+     62.5
+    ],
+    "schoenberg_19_6": [
+     83.0,
+     49.0
+    ],
+    "schumann_arabeske": [
+     83.1,
+     14.1
+    ]
+   },
+   "sn20|homr": {
+    "bach_inv07": [
+     59.7,
+     23.1
+    ],
+    "bach_inv09": [
+     74.7,
+     17.8
+    ],
+    "bach_inv11": [
+     65.6,
+     10.9
+    ],
+    "bach_inv12": [
+     55.9,
+     10.7
+    ],
+    "brahms_118_2": [
+     62.6,
+     11.0
+    ],
+    "haydn_xvi12_1": [
+     42.8,
+     28.6
+    ],
+    "haydn_xvi12_2": [
+     38.4,
+     1.2
+    ],
+    "haydn_xvi14_2": [
+     51.6,
+     13.0
+    ],
+    "haydn_xvi22_1": [
+     59.1,
+     11.7
+    ],
+    "haydn_xvi30_3": [
+     53.3,
+     16.3
+    ],
+    "schoenberg_19_2": [
+     90.2,
+     51.4
+    ],
+    "schoenberg_19_6": [
+     71.8,
+     22.9
+    ],
+    "schumann_arabeske": [
+     73.6,
+     20.3
+    ]
+   },
+   "ip14pm|audiveris": {
+    "bach_inv07": [
+     52.8,
+     24.0
+    ],
+    "bach_inv09": [
+     71.3,
+     29.3
+    ],
+    "bach_inv11": [
+     43.0,
+     25.6
+    ],
+    "bach_inv12": [
+     63.4,
+     52.8
+    ],
+    "brahms_118_2": [
+     77.4,
+     41.6
+    ],
+    "haydn_xvi12_1": [
+     72.9,
+     44.5
+    ],
+    "haydn_xvi12_2": [
+     65.8,
+     16.8
+    ],
+    "haydn_xvi14_2": [
+     59.7,
+     44.3
+    ],
+    "haydn_xvi22_1": [
+     77.3,
+     36.2
+    ],
+    "haydn_xvi30_3": [
+     51.9,
+     46.3
+    ],
+    "schoenberg_19_2": [
+     72.2,
+     63.7
+    ],
+    "schoenberg_19_6": [
+     74.1,
+     53.3
+    ],
+    "schumann_arabeske": [
+     76.4,
+     45.7
+    ]
+   },
+   "x12sp|audiveris": {
+    "bach_inv07": [
+     97.7,
+     28.2
+    ],
+    "bach_inv09": [
+     97.4,
+     25.6
+    ],
+    "bach_inv11": [
+     96.6,
+     34.9
+    ],
+    "bach_inv12": [
+     90.2,
+     32.7
+    ],
+    "brahms_118_2": [
+     94.0,
+     44.2
+    ],
+    "haydn_xvi12_1": [
+     96.8,
+     57.5
+    ],
+    "haydn_xvi12_2": [
+     98.3,
+     36.0
+    ],
+    "haydn_xvi14_2": [
+     92.4,
+     50.0
+    ],
+    "haydn_xvi22_1": [
+     85.4,
+     52.0
+    ],
+    "haydn_xvi30_3": [
+     92.9,
+     37.5
+    ],
+    "schoenberg_19_2": [
+     91.7,
+     80.9
+    ],
+    "schoenberg_19_6": [
+     97.7,
+     75.4
+    ],
+    "schumann_arabeske": [
+     93.3,
+     52.9
+    ]
+   },
+   "sn20|audiveris": {
+    "bach_inv07": [
+     96.8,
+     52.0
+    ],
+    "bach_inv09": [
+     93.2,
+     62.2
+    ],
+    "bach_inv11": [
+     97.4,
+     61.3
+    ],
+    "bach_inv12": [
+     90.9,
+     58.8
+    ],
+    "brahms_118_2": [
+     90.2,
+     49.8
+    ],
+    "haydn_xvi12_1": [
+     94.0,
+     85.5
+    ],
+    "haydn_xvi12_2": [
+     61.0,
+     42.4
+    ],
+    "haydn_xvi14_2": [
+     71.4,
+     49.5
+    ],
+    "haydn_xvi22_1": [
+     89.8,
+     71.7
+    ],
+    "haydn_xvi30_3": [
+     60.5,
+     37.3
+    ],
+    "schoenberg_19_2": [
+     94.0,
+     74.0
+    ],
+    "schoenberg_19_6": [
+     90.6,
+     58.4
+    ],
+    "schumann_arabeske": [
+     91.4,
+     52.0
+    ]
+   },
+   "ip14pm|smt": {
+    "bach_inv07": [
+     61.9,
+     36.2
+    ],
+    "bach_inv09": [
+     68.2,
+     14.6
+    ],
+    "bach_inv11": [
+     52.8,
+     35.8
+    ],
+    "bach_inv12": [
+     60.8,
+     21.9
+    ],
+    "brahms_118_2": [
+     81.1,
+     52.7
+    ],
+    "haydn_xvi12_1": [
+     66.0,
+     23.2
+    ],
+    "haydn_xvi12_2": [
+     83.0,
+     9.0
+    ],
+    "haydn_xvi14_2": [
+     68.1,
+     26.0
+    ],
+    "haydn_xvi22_1": [
+     80.1,
+     20.4
+    ],
+    "haydn_xvi30_3": [
+     62.5,
+     13.6
+    ],
+    "schoenberg_19_2": [
+     46.7,
+     40.5
+    ],
+    "schoenberg_19_6": [
+     61.2,
+     51.6
+    ],
+    "schumann_arabeske": [
+     81.7,
+     67.5
+    ]
+   },
+   "x12sp|smt": {
+    "bach_inv07": [
+     102.6,
+     39.0
+    ],
+    "bach_inv09": [
+     98.9,
+     37.9
+    ],
+    "bach_inv11": [
+     91.4,
+     42.1
+    ],
+    "bach_inv12": [
+     82.3,
+     21.2
+    ],
+    "brahms_118_2": [
+     95.5,
+     64.5
+    ],
+    "haydn_xvi12_1": [
+     94.5,
+     50.9
+    ],
+    "haydn_xvi12_2": [
+     104.2,
+     43.5
+    ],
+    "haydn_xvi14_2": [
+     96.7,
+     51.4
+    ],
+    "haydn_xvi22_1": [
+     88.9,
+     47.5
+    ],
+    "haydn_xvi30_3": [
+     107.0,
+     49.6
+    ],
+    "schoenberg_19_2": [
+     94.1,
+     95.0
+    ],
+    "schoenberg_19_6": [
+     118.2,
+     71.4
+    ],
+    "schumann_arabeske": [
+     94.0,
+     74.1
+    ]
+   },
+   "sn20|smt": {
+    "bach_inv07": [
+     118.6,
+     25.4
+    ],
+    "bach_inv09": [
+     88.8,
+     18.2
+    ],
+    "bach_inv11": [
+     97.6,
+     28.2
+    ],
+    "bach_inv12": [
+     91.8,
+     12.8
+    ],
+    "brahms_118_2": [
+     93.7,
+     54.7
+    ],
+    "haydn_xvi12_1": [
+     74.1,
+     31.9
+    ],
+    "haydn_xvi12_2": [
+     65.9,
+     14.7
+    ],
+    "haydn_xvi14_2": [
+     67.9,
+     20.1
+    ],
+    "haydn_xvi22_1": [
+     84.6,
+     21.9
+    ],
+    "haydn_xvi30_3": [
+     60.4,
+     26.0
+    ],
+    "schoenberg_19_2": [
+     80.0,
+     47.2
+    ],
+    "schoenberg_19_6": [
+     95.0,
+     40.0
+    ],
+    "schumann_arabeske": [
+     92.5,
+     65.3
+    ]
+   }
+  },
+  "pieces": {
+   "bach_inv07": 2,
+   "bach_inv09": 2,
+   "bach_inv11": 2,
+   "bach_inv12": 2,
+   "brahms_118_2": 6,
+   "haydn_xvi12_1": 3,
+   "haydn_xvi12_2": 2,
+   "haydn_xvi14_2": 2,
+   "haydn_xvi22_1": 4,
+   "haydn_xvi30_3": 1,
+   "schoenberg_19_2": 1,
+   "schoenberg_19_6": 1,
+   "schumann_arabeske": 4
+  }
+ },
+ "main_three_phones": {
+  "main": {
+   "ip14pm|v1|homr": [
+    47.9,
+    42.6,
+    53.3
+   ],
+   "ip14pm|v1|audiveris": [
+    69.9,
+    65.0,
+    74.5
+   ],
+   "ip14pm|v1|smt": [
+    72.9,
+    68.2,
+    77.4
+   ],
+   "ip14pm|oracle_rot|homr": [
+    27.3,
+    23.3,
+    31.3
+   ],
+   "ip14pm|oracle_rot|audiveris": [
+    55.4,
+    50.8,
+    60.1
+   ],
+   "ip14pm|oracle_rot|smt": [
+    62.6,
+    58.3,
+    66.8
+   ],
+   "ip14pm|v2|homr": [
+    14.8,
+    11.5,
+    18.7
+   ],
+   "ip14pm|v2|audiveris": [
+    39.2,
+    34.1,
+    44.7
+   ],
+   "ip14pm|v2|smt": [
+    35.6,
+    27.9,
+    43.9
+   ],
+   "ip14pm|oracle_rect|homr": [
+    7.4,
+    5.0,
+    10.2
+   ],
+   "ip14pm|oracle_rect|audiveris": [
+    31.6,
+    26.2,
+    37.2
+   ],
+   "ip14pm|oracle_rect|smt": [
+    29.7,
+    22.0,
+    37.9
+   ],
+   "ip14pm|uvdoc|homr": [
+    34.1,
+    28.4,
+    40.6
+   ],
+   "ip14pm|uvdoc|audiveris": [
+    74.5,
+    69.1,
+    79.7
+   ],
+   "ip14pm|uvdoc|smt": [
+    59.3,
+    52.0,
+    66.8
+   ],
+   "ip14pm|uvdoc_orot|homr": [
+    12.9,
+    9.8,
+    16.5
+   ],
+   "ip14pm|uvdoc_orot|audiveris": [
+    60.4,
+    55.5,
+    65.3
+   ],
+   "x12sp|v1|homr": [
+    83.2,
+    79.1,
+    87.1
+   ],
+   "x12sp|v1|audiveris": [
+    93.1,
+    90.6,
+    95.6
+   ],
+   "x12sp|v1|smt": [
+    94.5,
+    91.4,
+    97.8
+   ],
+   "x12sp|v2|homr": [
+    14.3,
+    9.6,
+    19.9
+   ],
+   "x12sp|v2|audiveris": [
+    45.4,
+    39.6,
+    51.5
+   ],
+   "x12sp|v2|smt": [
+    52.8,
+    45.7,
+    60.2
+   ],
+   "x12sp|oracle_rect|homr": [
+    8.0,
+    5.2,
+    11.1
+   ],
+   "x12sp|oracle_rect|audiveris": [
+    40.3,
+    34.3,
+    46.2
+   ],
+   "x12sp|oracle_rect|smt": [
+    31.9,
+    23.1,
+    40.9
+   ],
+   "x12sp|uvdoc|homr": [
+    85.0,
+    79.9,
+    89.5
+   ],
+   "x12sp|uvdoc|audiveris": [
+    99.9,
+    99.7,
+    100.0
+   ],
+   "x12sp|uvdoc|smt": [
+    102.7,
+    98.8,
+    107.5
+   ],
+   "x12sp|uvdoc_orot|homr": [
+    46.8,
+    41.0,
+    52.5
+   ],
+   "x12sp|uvdoc_orot|audiveris": [
+    97.4,
+    96.1,
+    98.5
+   ],
+   "sn20|v1|homr": [
+    60.6,
+    55.9,
+    65.1
+   ],
+   "sn20|v1|audiveris": [
+    88.6,
+    85.0,
+    91.7
+   ],
+   "sn20|v1|smt": [
+    87.5,
+    82.4,
+    92.5
+   ],
+   "sn20|v2|homr": [
+    15.6,
+    12.1,
+    19.9
+   ],
+   "sn20|v2|audiveris": [
+    59.1,
+    52.6,
+    65.3
+   ],
+   "sn20|v2|smt": [
+    35.3,
+    27.9,
+    43.1
+   ],
+   "sn20|oracle_rect|homr": [
+    10.3,
+    7.7,
+    13.1
+   ],
+   "sn20|oracle_rect|audiveris": [
+    60.3,
+    53.7,
+    67.1
+   ],
+   "sn20|oracle_rect|smt": [
+    27.3,
+    20.3,
+    35.2
+   ],
+   "sn20|uvdoc|homr": [
+    60.0,
+    54.3,
+    65.3
+   ],
+   "sn20|uvdoc|audiveris": [
+    93.5,
+    91.6,
+    95.1
+   ],
+   "sn20|uvdoc|smt": [
+    88.4,
+    85.2,
+    91.9
+   ],
+   "sn20|uvdoc_orot|homr": [
+    28.5,
+    24.7,
+    33.2
+   ],
+   "sn20|uvdoc_orot|audiveris": [
+    93.0,
+    90.5,
+    94.9
+   ]
+  },
+  "fail": {
+   "ip14pm|v1|homr": 10.6,
+   "ip14pm|v1|audiveris": 36.2,
+   "ip14pm|v1|smt": 0.0,
+   "ip14pm|oracle_rot|homr": 3.1,
+   "ip14pm|oracle_rot|audiveris": 22.5,
+   "ip14pm|oracle_rot|smt": 0.0,
+   "ip14pm|v2|homr": 1.9,
+   "ip14pm|v2|audiveris": 7.5,
+   "ip14pm|v2|smt": 0.0,
+   "ip14pm|oracle_rect|homr": 1.2,
+   "ip14pm|oracle_rect|audiveris": 6.2,
+   "ip14pm|oracle_rect|smt": 0.0,
+   "ip14pm|uvdoc|homr": 12.5,
+   "ip14pm|uvdoc|audiveris": 31.9,
+   "ip14pm|uvdoc|smt": 0.0,
+   "ip14pm|uvdoc_orot|homr": 1.2,
+   "ip14pm|uvdoc_orot|audiveris": 18.8,
+   "x12sp|v1|homr": 18.8,
+   "x12sp|v1|audiveris": 62.5,
+   "x12sp|v1|smt": 0.0,
+   "x12sp|v2|homr": 0.6,
+   "x12sp|v2|audiveris": 8.1,
+   "x12sp|v2|smt": 0.0,
+   "x12sp|oracle_rect|homr": 0.6,
+   "x12sp|oracle_rect|audiveris": 3.1,
+   "x12sp|oracle_rect|smt": 0.0,
+   "x12sp|uvdoc|homr": 30.6,
+   "x12sp|uvdoc|audiveris": 95.6,
+   "x12sp|uvdoc|smt": 0.0,
+   "x12sp|uvdoc_orot|homr": 6.2,
+   "x12sp|uvdoc_orot|audiveris": 83.8,
+   "sn20|v1|homr": 9.4,
+   "sn20|v1|audiveris": 58.1,
+   "sn20|v1|smt": 0.0,
+   "sn20|v2|homr": 1.9,
+   "sn20|v2|audiveris": 5.0,
+   "sn20|v2|smt": 0.0,
+   "sn20|oracle_rect|homr": 1.2,
+   "sn20|oracle_rect|audiveris": 7.5,
+   "sn20|oracle_rect|smt": 0.0,
+   "sn20|uvdoc|homr": 11.2,
+   "sn20|uvdoc|audiveris": 46.9,
+   "sn20|uvdoc|smt": 0.0,
+   "sn20|uvdoc_orot|homr": 5.0,
+   "sn20|uvdoc_orot|audiveris": 45.0
+  },
+  "paired": {
+   "ip14pm|v2-v1|homr": {
+    "diff": -33.1,
+    "lo": -39.5,
+    "hi": -26.3,
+    "better": 32,
+    "n": 160
+   },
+   "ip14pm|v2-oracle|homr": {
+    "diff": 7.4,
+    "lo": 4.6,
+    "hi": 10.4,
+    "better": 1,
+    "n": 160
+   },
+   "ip14pm|v2-uvdoc|homr": {
+    "diff": -19.3,
+    "lo": -26.4,
+    "hi": -12.5,
+    "better": 24,
+    "n": 160
+   },
+   "ip14pm|v2-uvdocorot|homr": {
+    "diff": 1.9,
+    "lo": -2.2,
+    "hi": 6.4,
+    "better": 12,
+    "n": 160
+   },
+   "ip14pm|v2-v1|audiveris": {
+    "diff": -30.7,
+    "lo": -36.4,
+    "hi": -24.7,
+    "better": 31,
+    "n": 160
+   },
+   "ip14pm|v2-oracle|audiveris": {
+    "diff": 7.6,
+    "lo": 3.7,
+    "hi": 11.8,
+    "better": 5,
+    "n": 160
+   },
+   "ip14pm|v2-uvdoc|audiveris": {
+    "diff": -35.3,
+    "lo": -41.8,
+    "hi": -27.9,
+    "better": 31,
+    "n": 160
+   },
+   "ip14pm|v2-uvdocorot|audiveris": {
+    "diff": -21.2,
+    "lo": -27.3,
+    "hi": -14.6,
+    "better": 30,
+    "n": 160
+   },
+   "ip14pm|v2-v1|smt": {
+    "diff": -37.2,
+    "lo": -44.4,
+    "hi": -30.2,
+    "better": 31,
+    "n": 160
+   },
+   "ip14pm|v2-oracle|smt": {
+    "diff": 5.9,
+    "lo": 1.2,
+    "hi": 11.4,
+    "better": 10,
+    "n": 160
+   },
+   "ip14pm|v2-uvdoc|smt": {
+    "diff": -23.7,
+    "lo": -30.3,
+    "hi": -16.8,
+    "better": 27,
+    "n": 160
+   },
+   "x12sp|v2-v1|homr": {
+    "diff": -68.8,
+    "lo": -74.8,
+    "hi": -61.5,
+    "better": 32,
+    "n": 160
+   },
+   "x12sp|v2-oracle|homr": {
+    "diff": 6.3,
+    "lo": 2.7,
+    "hi": 10.8,
+    "better": 10,
+    "n": 160
+   },
+   "x12sp|v2-uvdoc|homr": {
+    "diff": -70.7,
+    "lo": -77.7,
+    "hi": -62.1,
+    "better": 32,
+    "n": 160
+   },
+   "x12sp|v2-uvdocorot|homr": {
+    "diff": -32.5,
+    "lo": -40.2,
+    "hi": -24.3,
+    "better": 29,
+    "n": 160
+   },
+   "x12sp|v2-v1|audiveris": {
+    "diff": -47.7,
+    "lo": -53.9,
+    "hi": -41.6,
+    "better": 32,
+    "n": 160
+   },
+   "x12sp|v2-oracle|audiveris": {
+    "diff": 5.2,
+    "lo": 1.8,
+    "hi": 9.1,
+    "better": 10,
+    "n": 160
+   },
+   "x12sp|v2-uvdoc|audiveris": {
+    "diff": -54.4,
+    "lo": -60.0,
+    "hi": -48.7,
+    "better": 32,
+    "n": 160
+   },
+   "x12sp|v2-uvdocorot|audiveris": {
+    "diff": -52.0,
+    "lo": -57.7,
+    "hi": -46.2,
+    "better": 32,
+    "n": 160
+   },
+   "x12sp|v2-v1|smt": {
+    "diff": -41.6,
+    "lo": -48.2,
+    "hi": -35.1,
+    "better": 30,
+    "n": 160
+   },
+   "x12sp|v2-oracle|smt": {
+    "diff": 21.0,
+    "lo": 14.7,
+    "hi": 27.5,
+    "better": 3,
+    "n": 160
+   },
+   "x12sp|v2-uvdoc|smt": {
+    "diff": -49.8,
+    "lo": -58.2,
+    "hi": -41.6,
+    "better": 31,
+    "n": 160
+   },
+   "sn20|v2-v1|homr": {
+    "diff": -45.0,
+    "lo": -49.9,
+    "hi": -39.4,
+    "better": 31,
+    "n": 160
+   },
+   "sn20|v2-oracle|homr": {
+    "diff": 5.3,
+    "lo": 1.4,
+    "hi": 9.6,
+    "better": 8,
+    "n": 160
+   },
+   "sn20|v2-uvdoc|homr": {
+    "diff": -44.4,
+    "lo": -50.3,
+    "hi": -37.7,
+    "better": 31,
+    "n": 160
+   },
+   "sn20|v2-uvdocorot|homr": {
+    "diff": -12.9,
+    "lo": -18.2,
+    "hi": -7.8,
+    "better": 27,
+    "n": 160
+   },
+   "sn20|v2-v1|audiveris": {
+    "diff": -29.5,
+    "lo": -35.8,
+    "hi": -23.3,
+    "better": 32,
+    "n": 160
+   },
+   "sn20|v2-oracle|audiveris": {
+    "diff": -1.2,
+    "lo": -4.5,
+    "hi": 2.1,
+    "better": 16,
+    "n": 160
+   },
+   "sn20|v2-uvdoc|audiveris": {
+    "diff": -34.4,
+    "lo": -40.3,
+    "hi": -28.3,
+    "better": 31,
+    "n": 160
+   },
+   "sn20|v2-uvdocorot|audiveris": {
+    "diff": -33.9,
+    "lo": -40.0,
+    "hi": -27.5,
+    "better": 31,
+    "n": 160
+   },
+   "sn20|v2-v1|smt": {
+    "diff": -52.2,
+    "lo": -59.9,
+    "hi": -43.9,
+    "better": 32,
+    "n": 160
+   },
+   "sn20|v2-oracle|smt": {
+    "diff": 8.0,
+    "lo": 4.6,
+    "hi": 11.6,
+    "better": 6,
+    "n": 160
+   },
+   "sn20|v2-uvdoc|smt": {
+    "diff": -53.1,
+    "lo": -59.6,
+    "hi": -46.0,
+    "better": 32,
+    "n": 160
+   }
+  },
+  "bycond": {
+   "ip14pm|v1|homr": {
+    "bong": 40.8,
+    "den_ban": 40.3,
+    "nen_roi": 34.9,
+    "nghieng": 75.4,
+    "sang": 48.3
+   },
+   "ip14pm|v1|audiveris": {
+    "bong": 74.6,
+    "den_ban": 53.6,
+    "nen_roi": 78.2,
+    "nghieng": 97.7,
+    "sang": 45.3
+   },
+   "ip14pm|v1|smt": {
+    "bong": 69.8,
+    "den_ban": 57.4,
+    "nen_roi": 91.9,
+    "nghieng": 97.6,
+    "sang": 47.6
+   },
+   "ip14pm|oracle_rot|homr": {
+    "bong": 10.5,
+    "den_ban": 6.3,
+    "nen_roi": 31.4,
+    "nghieng": 75.4,
+    "sang": 13.0
+   },
+   "ip14pm|oracle_rot|audiveris": {
+    "bong": 57.1,
+    "den_ban": 31.2,
+    "nen_roi": 76.5,
+    "nghieng": 97.7,
+    "sang": 14.5
+   },
+   "ip14pm|oracle_rot|smt": {
+    "bong": 59.7,
+    "den_ban": 38.0,
+    "nen_roi": 91.3,
+    "nghieng": 97.6,
+    "sang": 26.4
+   },
+   "ip14pm|v2|homr": {
+    "bong": 5.2,
+    "den_ban": 16.2,
+    "nen_roi": 12.7,
+    "nghieng": 33.2,
+    "sang": 6.9
+   },
+   "ip14pm|v2|audiveris": {
+    "bong": 23.5,
+    "den_ban": 25.0,
+    "nen_roi": 63.7,
+    "nghieng": 68.9,
+    "sang": 14.9
+   },
+   "ip14pm|v2|smt": {
+    "bong": 28.0,
+    "den_ban": 28.0,
+    "nen_roi": 38.3,
+    "nghieng": 56.5,
+    "sang": 27.2
+   },
+   "ip14pm|oracle_rect|homr": {
+    "bong": 5.0,
+    "den_ban": 6.5,
+    "nen_roi": 5.8,
+    "nghieng": 14.5,
+    "sang": 5.1
+   },
+   "ip14pm|oracle_rect|audiveris": {
+    "bong": 21.6,
+    "den_ban": 21.9,
+    "nen_roi": 56.6,
+    "nghieng": 44.3,
+    "sang": 13.6
+   },
+   "ip14pm|oracle_rect|smt": {
+    "bong": 30.1,
+    "den_ban": 26.2,
+    "nen_roi": 25.5,
+    "nghieng": 40.1,
+    "sang": 26.5
+   },
+   "ip14pm|uvdoc|homr": {
+    "bong": 37.5,
+    "den_ban": 40.7,
+    "nen_roi": 10.2,
+    "nghieng": 42.0,
+    "sang": 40.2
+   },
+   "ip14pm|uvdoc|audiveris": {
+    "bong": 60.1,
+    "den_ban": 67.0,
+    "nen_roi": 89.9,
+    "nghieng": 98.2,
+    "sang": 57.2
+   },
+   "ip14pm|uvdoc|smt": {
+    "bong": 58.0,
+    "den_ban": 55.6,
+    "nen_roi": 64.0,
+    "nghieng": 64.3,
+    "sang": 54.5
+   },
+   "ip14pm|uvdoc_orot|homr": {
+    "bong": 4.9,
+    "den_ban": 6.1,
+    "nen_roi": 6.8,
+    "nghieng": 42.0,
+    "sang": 4.9
+   },
+   "ip14pm|uvdoc_orot|audiveris": {
+    "bong": 36.6,
+    "den_ban": 50.6,
+    "nen_roi": 89.9,
+    "nghieng": 98.2,
+    "sang": 26.4
+   },
+   "x12sp|v1|homr": {
+    "bong": 94.2,
+    "den_ban": 83.6,
+    "nen_roi": 91.2,
+    "nghieng": 69.5,
+    "sang": 77.3
+   },
+   "x12sp|v1|audiveris": {
+    "bong": 98.1,
+    "den_ban": 86.8,
+    "nen_roi": 98.8,
+    "nghieng": 98.8,
+    "sang": 83.2
+   },
+   "x12sp|v1|smt": {
+    "bong": 105.9,
+    "den_ban": 84.3,
+    "nen_roi": 100.8,
+    "nghieng": 97.1,
+    "sang": 84.3
+   },
+   "x12sp|v2|homr": {
+    "bong": 7.8,
+    "den_ban": 16.3,
+    "nen_roi": 10.6,
+    "nghieng": 27.6,
+    "sang": 9.3
+   },
+   "x12sp|v2|audiveris": {
+    "bong": 20.7,
+    "den_ban": 55.1,
+    "nen_roi": 54.6,
+    "nghieng": 72.1,
+    "sang": 24.7
+   },
+   "x12sp|v2|smt": {
+    "bong": 34.4,
+    "den_ban": 69.7,
+    "nen_roi": 33.9,
+    "nghieng": 53.3,
+    "sang": 72.9
+   },
+   "x12sp|oracle_rect|homr": {
+    "bong": 5.3,
+    "den_ban": 6.1,
+    "nen_roi": 5.6,
+    "nghieng": 16.9,
+    "sang": 6.0
+   },
+   "x12sp|oracle_rect|audiveris": {
+    "bong": 18.4,
+    "den_ban": 48.3,
+    "nen_roi": 49.3,
+    "nghieng": 66.6,
+    "sang": 18.6
+   },
+   "x12sp|oracle_rect|smt": {
+    "bong": 35.6,
+    "den_ban": 26.1,
+    "nen_roi": 30.4,
+    "nghieng": 41.4,
+    "sang": 25.7
+   },
+   "x12sp|uvdoc|homr": {
+    "bong": 95.6,
+    "den_ban": 91.2,
+    "nen_roi": 89.1,
+    "nghieng": 71.8,
+    "sang": 77.4
+   },
+   "x12sp|uvdoc|audiveris": {
+    "bong": 99.7,
+    "den_ban": 100.0,
+    "nen_roi": 99.8,
+    "nghieng": 99.9,
+    "sang": 100.0
+   },
+   "x12sp|uvdoc|smt": {
+    "bong": 105.4,
+    "den_ban": 100.9,
+    "nen_roi": 105.6,
+    "nghieng": 103.9,
+    "sang": 97.7
+   },
+   "x12sp|uvdoc_orot|homr": {
+    "bong": 10.3,
+    "den_ban": 63.7,
+    "nen_roi": 53.4,
+    "nghieng": 72.6,
+    "sang": 34.1
+   },
+   "x12sp|uvdoc_orot|audiveris": {
+    "bong": 87.6,
+    "den_ban": 100.0,
+    "nen_roi": 99.6,
+    "nghieng": 99.9,
+    "sang": 99.9
+   },
+   "sn20|v1|homr": {
+    "bong": 54.0,
+    "den_ban": 39.8,
+    "nen_roi": 89.9,
+    "nghieng": 76.0,
+    "sang": 43.5
+   },
+   "sn20|v1|audiveris": {
+    "bong": 91.2,
+    "den_ban": 83.9,
+    "nen_roi": 98.7,
+    "nghieng": 100.0,
+    "sang": 68.9
+   },
+   "sn20|v1|smt": {
+    "bong": 97.1,
+    "den_ban": 78.2,
+    "nen_roi": 102.0,
+    "nghieng": 98.7,
+    "sang": 61.5
+   },
+   "sn20|v2|homr": {
+    "bong": 8.1,
+    "den_ban": 6.6,
+    "nen_roi": 12.6,
+    "nghieng": 41.7,
+    "sang": 9.0
+   },
+   "sn20|v2|audiveris": {
+    "bong": 42.9,
+    "den_ban": 52.9,
+    "nen_roi": 75.5,
+    "nghieng": 79.5,
+    "sang": 44.7
+   },
+   "sn20|v2|smt": {
+    "bong": 30.7,
+    "den_ban": 30.2,
+    "nen_roi": 38.6,
+    "nghieng": 46.0,
+    "sang": 31.0
+   },
+   "sn20|oracle_rect|homr": {
+    "bong": 4.8,
+    "den_ban": 7.2,
+    "nen_roi": 5.5,
+    "nghieng": 27.6,
+    "sang": 6.5
+   },
+   "sn20|oracle_rect|audiveris": {
+    "bong": 48.2,
+    "den_ban": 46.8,
+    "nen_roi": 82.0,
+    "nghieng": 76.4,
+    "sang": 48.0
+   },
+   "sn20|oracle_rect|smt": {
+    "bong": 26.1,
+    "den_ban": 26.1,
+    "nen_roi": 24.8,
+    "nghieng": 33.7,
+    "sang": 26.0
+   },
+   "sn20|uvdoc|homr": {
+    "bong": 46.6,
+    "den_ban": 38.9,
+    "nen_roi": 87.2,
+    "nghieng": 82.1,
+    "sang": 45.2
+   },
+   "sn20|uvdoc|audiveris": {
+    "bong": 91.4,
+    "den_ban": 95.2,
+    "nen_roi": 96.4,
+    "nghieng": 99.9,
+    "sang": 84.5
+   },
+   "sn20|uvdoc|smt": {
+    "bong": 87.5,
+    "den_ban": 78.1,
+    "nen_roi": 94.0,
+    "nghieng": 103.1,
+    "sang": 79.2
+   },
+   "sn20|uvdoc_orot|homr": {
+    "bong": 10.9,
+    "den_ban": 12.0,
+    "nen_roi": 16.9,
+    "nghieng": 82.5,
+    "sang": 20.5
+   },
+   "sn20|uvdoc_orot|audiveris": {
+    "bong": 93.5,
+    "den_ban": 91.7,
+    "nen_roi": 98.6,
+    "nghieng": 99.9,
+    "sang": 81.1
+   }
+  },
+  "closure": {
+   "ip14pm|homr": 82,
+   "ip14pm|audiveris": 80,
+   "ip14pm|smt": 86,
+   "x12sp|homr": 92,
+   "x12sp|audiveris": 90,
+   "x12sp|smt": 66,
+   "sn20|homr": 90,
+   "sn20|audiveris": 104,
+   "sn20|smt": 87
+  },
+  "dist": {
+   "ip14pm|v1|homr": {
+    "le10": 34,
+    "ge80": 39
+   },
+   "ip14pm|v1|audiveris": {
+    "le10": 13,
+    "ge80": 58
+   },
+   "ip14pm|v1|smt": {
+    "le10": 9,
+    "ge80": 62
+   },
+   "ip14pm|v2|homr": {
+    "le10": 67,
+    "ge80": 9
+   },
+   "ip14pm|v2|audiveris": {
+    "le10": 26,
+    "ge80": 18
+   },
+   "ip14pm|v2|smt": {
+    "le10": 24,
+    "ge80": 9
+   },
+   "ip14pm|oracle_rect|homr": {
+    "le10": 79,
+    "ge80": 2
+   },
+   "ip14pm|oracle_rect|audiveris": {
+    "le10": 30,
+    "ge80": 10
+   },
+   "ip14pm|oracle_rect|smt": {
+    "le10": 35,
+    "ge80": 6
+   },
+   "x12sp|v1|homr": {
+    "le10": 7,
+    "ge80": 79
+   },
+   "x12sp|v1|audiveris": {
+    "le10": 1,
+    "ge80": 93
+   },
+   "x12sp|v1|smt": {
+    "le10": 2,
+    "ge80": 92
+   },
+   "x12sp|v2|homr": {
+    "le10": 66,
+    "ge80": 12
+   },
+   "x12sp|v2|audiveris": {
+    "le10": 18,
+    "ge80": 28
+   },
+   "x12sp|v2|smt": {
+    "le10": 17,
+    "ge80": 31
+   },
+   "x12sp|oracle_rect|homr": {
+    "le10": 78,
+    "ge80": 2
+   },
+   "x12sp|oracle_rect|audiveris": {
+    "le10": 21,
+    "ge80": 16
+   },
+   "x12sp|oracle_rect|smt": {
+    "le10": 38,
+    "ge80": 11
+   },
+   "sn20|v1|homr": {
+    "le10": 26,
+    "ge80": 54
+   },
+   "sn20|v1|audiveris": {
+    "le10": 3,
+    "ge80": 83
+   },
+   "sn20|v1|smt": {
+    "le10": 5,
+    "ge80": 81
+   },
+   "sn20|v2|homr": {
+    "le10": 65,
+    "ge80": 10
+   },
+   "sn20|v2|audiveris": {
+    "le10": 3,
+    "ge80": 34
+   },
+   "sn20|v2|smt": {
+    "le10": 19,
+    "ge80": 11
+   },
+   "sn20|oracle_rect|homr": {
+    "le10": 76,
+    "ge80": 4
+   },
+   "sn20|oracle_rect|audiveris": {
+    "le10": 4,
+    "ge80": 36
+   },
+   "sn20|oracle_rect|smt": {
+    "le10": 32,
+    "ge80": 3
+   }
+  },
+  "scans": {
+   "ip14pm|v1|homr": 5.7,
+   "ip14pm|v1|audiveris": 51.4,
+   "ip14pm|v1|smt": 29.9,
+   "ip14pm|oracle_rot|homr": 5.7,
+   "ip14pm|oracle_rot|audiveris": 51.4,
+   "ip14pm|oracle_rot|smt": 29.9,
+   "ip14pm|v2|homr": 7.0,
+   "ip14pm|v2|audiveris": 52.8,
+   "ip14pm|v2|smt": 32.1,
+   "ip14pm|oracle_rect|homr": 5.7,
+   "ip14pm|oracle_rect|audiveris": 51.4,
+   "ip14pm|oracle_rect|smt": 29.8,
+   "ip14pm|uvdoc|homr": 10.0,
+   "ip14pm|uvdoc|audiveris": 76.4,
+   "ip14pm|uvdoc|smt": 26.5,
+   "ip14pm|uvdoc_orot|homr": 10.0,
+   "ip14pm|uvdoc_orot|audiveris": 76.4,
+   "x12sp|v1|homr": 53.5,
+   "x12sp|v1|audiveris": 62.7,
+   "x12sp|v1|smt": 64.8,
+   "x12sp|v2|homr": 11.3,
+   "x12sp|v2|audiveris": 29.9,
+   "x12sp|v2|smt": 30.6,
+   "x12sp|oracle_rect|homr": 53.5,
+   "x12sp|oracle_rect|audiveris": 62.7,
+   "x12sp|oracle_rect|smt": 64.3,
+   "x12sp|uvdoc|homr": 52.2,
+   "x12sp|uvdoc|audiveris": 82.2,
+   "x12sp|uvdoc|smt": 68.4,
+   "x12sp|uvdoc_orot|homr": 7.9,
+   "x12sp|uvdoc_orot|audiveris": 72.8,
+   "sn20|v1|homr": 19.8,
+   "sn20|v1|audiveris": 52.8,
+   "sn20|v1|smt": 41.2,
+   "sn20|v2|homr": 19.9,
+   "sn20|v2|audiveris": 51.5,
+   "sn20|v2|smt": 34.7,
+   "sn20|oracle_rect|homr": 19.8,
+   "sn20|oracle_rect|audiveris": 52.8,
+   "sn20|oracle_rect|smt": 44.0,
+   "sn20|uvdoc|homr": 20.0,
+   "sn20|uvdoc|audiveris": 82.7,
+   "sn20|uvdoc|smt": 42.3,
+   "sn20|uvdoc_orot|homr": 6.3,
+   "sn20|uvdoc_orot|audiveris": 81.6
+  },
+  "common": [
+   [
+    "ip14pm",
+    "homr",
+    "raw",
+    -33.1
+   ],
+   [
+    "ip14pm",
+    "homr",
+    "norm",
+    -33.9
+   ],
+   [
+    "ip14pm",
+    "audiveris",
+    "raw",
+    -21.6
+   ],
+   [
+    "ip14pm",
+    "audiveris",
+    "norm",
+    -32.5
+   ],
+   [
+    "ip14pm",
+    "audiveris",
+    "bin",
+    -30.7
+   ],
+   [
+    "ip14pm",
+    "smt",
+    "raw",
+    -49.2
+   ],
+   [
+    "ip14pm",
+    "smt",
+    "norm",
+    -38.4
+   ],
+   [
+    "x12sp",
+    "homr",
+    "raw",
+    -68.8
+   ],
+   [
+    "x12sp",
+    "homr",
+    "norm",
+    -69.8
+   ],
+   [
+    "x12sp",
+    "audiveris",
+    "raw",
+    -34.6
+   ],
+   [
+    "x12sp",
+    "audiveris",
+    "norm",
+    -50.6
+   ],
+   [
+    "x12sp",
+    "audiveris",
+    "bin",
+    -47.7
+   ],
+   [
+    "x12sp",
+    "smt",
+    "raw",
+    -49.8
+   ],
+   [
+    "sn20",
+    "homr",
+    "raw",
+    -45.0
+   ],
+   [
+    "sn20",
+    "audiveris",
+    "raw",
+    -37.2
+   ],
+   [
+    "sn20",
+    "audiveris",
+    "bin",
+    -29.5
+   ]
+  ],
+  "ciratio": 2.06,
+  "pagemean": 4.3
+ }
+}
